@@ -1,6 +1,5 @@
 Segmentation
 
-
 deeplabv3_plus
 
 TF https://keras.io/examples/vision/deeplabv3_plus/
@@ -8,3 +7,23 @@ TF https://keras.io/examples/vision/deeplabv3_plus/
 TF https://github.com/lattice-ai/DeepLabV3-Plus
 
 https://pytorch.kr/hub/pytorch_vision_deeplabv3_resnet101/
+
+
+CGNet
+
+HRNet
+
+Fast-SCNN
+
+HRNet
+
+Panopic FPN
+
+
+Seg-L
+
+Swin-L UperNet
+
+SETR-L MLA
+
+
