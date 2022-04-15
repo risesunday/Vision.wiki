@@ -2,10 +2,6 @@ Reference site
 
 <<Reference>>
 
-<Reference Code>
-https://debuggercafe.com/semantic-segmentation-using-pytorch-deeplabv3-resnet50/
-
-https://github.com/uvipen/SSD-pytorch/
 
 <Pytorch Visualization)
 https://bo-10000.tistory.com/114
