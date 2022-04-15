@@ -2,7 +2,7 @@ Pytorch
 
 https://pytorch.org/tutorials/
 
-<Pytorch Visualization>
+Pytorch Visualization
 
 https://bo-10000.tistory.com/114
 
