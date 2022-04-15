@@ -4,8 +4,6 @@ Reference site
 
 
 <Pytorch Visualization)
-https://bo-10000.tistory.com/114
-https://gaussian37.github.io/dl-pytorch-observe/
 
 deeplabv3_plus
 TF https://keras.io/examples/vision/deeplabv3_plus/
