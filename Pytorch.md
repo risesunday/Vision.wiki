@@ -20,6 +20,10 @@ input shape (N,C,H,W) = (Batch_size, channel, height, width)
 
 conv2d(in_ch, out_ch, kernel size, stride, padding) 
 
+[Pytorch - Pretrained 보기]
+
+https://deep-learning-study.tistory.com/476
+
 Pytorch Visualization
 
 https://bo-10000.tistory.com/114
