@@ -22,6 +22,9 @@ https://gaussian37.github.io/dl-pytorch-conv2d/ (conv2d 설명)
 
 https://wegonnamakeit.tistory.com/48 (conv2d 설명)
 
+input shape (N,C,H,W) = (Batch_size, channel, height, width)
+
+conv2d(in_ch, out_ch, kernel size, stride, padding) 
 
 docker 
 docker-pytorch 설치 
