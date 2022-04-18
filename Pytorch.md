@@ -7,6 +7,13 @@ Pytorch Visualization
 https://bo-10000.tistory.com/114
 
 https://gaussian37.github.io/dl-pytorch-observe/
+https://gaussian37.github.io/dl-pytorch-snippets/ (pytorch 기본 문법 및 코드, 팁 snippet)
+https://wikidocs.net/book/2788
+https://sensibilityit.tistory.com/511 (Pytorch 코드 작성 팁)
+https://sensibilityit.tistory.com/512?category=731657 (Pytorch에서 Tensorboad 활용 팁)
+https://guru.tistory.com/70 (conv2d 설명)
+https://gaussian37.github.io/dl-pytorch-conv2d/ (conv2d 설명)
+https://wegonnamakeit.tistory.com/48 (conv2d 설명)
 
 
 docker 
