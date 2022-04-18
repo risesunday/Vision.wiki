@@ -1,5 +1,26 @@
 Detection
 
+
+[SSD-Pytorch]
+
+https://github.com/uvipen/SSD-pytorch/
+
+https://github.com/amdegroot/ssd.pytorch/blob/master/ssd.py
+
+https://modelzoo.co/framework/pytorch
+
+https://github.com/ruotianluo/pytorch-faster-rcnn
+
+
+https://junha1125.github.io/blog/artificial-intelligence/2021-01-29-SSDwithCode/ (Pytorch - Blog)
+
+https://taeu.github.io/paper/deeplearning-paper-ssd/ (Blog - 이론 정리)
+
+[Torch vision]
+
+https://github.com/pytorch/vision/blob/main/torchvision/models/detection/rpn.py
+
+
 <Reference Code>
 
 Object Detection fine tuing 튜토리얼
@@ -33,4 +54,18 @@ SSD Resnet
 https://debuggercafe.com/object-detection-using-ssd300-resnet50-and-pytorch/
 
 https://pytorch.org/hub/nvidia_deeplearningexamples_ssd/
+
+[Resnet50]
+
+https://eremo2002.tistory.com/76 (TF)
+
+https://velog.io/@arittung/ResNet-50 (Pytorch - Blog)
+
+https://jisuhan.tistory.com/entry/CNN-ResNet50-%ED%86%BA%EC%95%84%EB%B3%B4%EA%B8%B0-%EA%B5%AC%EC%A1%B0%EC%99%80-%EC%BD%94%EB%93%9C-%EB%B6%84%EC%84%9D
+(Blog)
+
+[Mobilenetv2]
+
+https://gaussian37.github.io/dl-concept-mobilenet_v2/
+
 
