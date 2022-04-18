@@ -27,6 +27,7 @@ input shape (N,C,H,W) = (Batch_size, channel, height, width)
 conv2d(in_ch, out_ch, kernel size, stride, padding) 
 
 ================================================
+
 docker 
 docker-pytorch 설치 
 https://better-tomorrow.tistory.com/entry/Docker%EC%97%90%EC%84%9C-Pytorch-%EC%84%A4%EC%B9%98?category=459863
