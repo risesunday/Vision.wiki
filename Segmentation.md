@@ -8,7 +8,7 @@ TF https://github.com/lattice-ai/DeepLabV3-Plus
 
 https://pytorch.kr/hub/pytorch_vision_deeplabv3_resnet101/
 
-https://github.com/yassouali/pytorch-segmentation/blob/master/models/deeplabv3_plus.py
+https://github.com/yassouali/pytorch-segmentation/blob/master/models/deeplabv3_plus.py (Good)
 
 https://github.com/jfzhang95/pytorch-deeplab-xception
 
