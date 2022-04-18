@@ -6,6 +6,8 @@ TF https://keras.io/examples/vision/deeplabv3_plus/
 
 TF https://github.com/lattice-ai/DeepLabV3-Plus
 
+https://github.com/qubvel/segmentation_models.pytorch
+
 https://pytorch.kr/hub/pytorch_vision_deeplabv3_resnet101/
 
 https://github.com/yassouali/pytorch-segmentation/blob/master/models/deeplabv3_plus.py (Good)
