@@ -2,12 +2,6 @@ Pytorch
 
 https://pytorch.org/tutorials/
 
-Pytorch Visualization
-
-https://bo-10000.tistory.com/114
-
-https://gaussian37.github.io/dl-pytorch-observe/
-
 https://gaussian37.github.io/dl-pytorch-snippets/ (pytorch 기본 문법 및 코드, 팁 snippet)
 
 https://wikidocs.net/book/2788
@@ -25,6 +19,12 @@ https://wegonnamakeit.tistory.com/48 (conv2d 설명)
 input shape (N,C,H,W) = (Batch_size, channel, height, width)
 
 conv2d(in_ch, out_ch, kernel size, stride, padding) 
+
+Pytorch Visualization
+
+https://bo-10000.tistory.com/114
+
+https://gaussian37.github.io/dl-pytorch-observe/
 
 ================================================
 
