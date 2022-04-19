@@ -14,6 +14,8 @@ https://github.com/yassouali/pytorch-segmentation/blob/master/models/deeplabv3_p
 
 https://github.com/jfzhang95/pytorch-deeplab-xception
 
+https://github.com/NVIDIA/semantic-segmentation
+
 https://wooono.tistory.com/267
 
 CGNet
