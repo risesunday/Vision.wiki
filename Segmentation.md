@@ -20,7 +20,7 @@ https://wooono.tistory.com/267
 
 CGNet
 
-https://github.com/wutianyiRosun/CGNet
+https://github.com/wutianyiRosun/CGNet [PT]
 
 HRNet
 
