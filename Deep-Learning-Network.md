@@ -3,3 +3,17 @@ Deep Learning Network
 ResNet
 
 https://pytorch.org/vision/stable/_modules/torchvision/models/resnet.html
+
+[Transformer]
+
+ViT
+
+https://arxiv.org/abs/2010.11929
+
+DeiT
+
+https://arxiv.org/abs/2012.12877
+
+Swin Transformer
+
+https://arxiv.org/abs/2103.14030
