@@ -10,7 +10,7 @@ https://github.com/qubvel/segmentation_models.pytorch [PT] [5.2k stars]
 
 https://pytorch.kr/hub/pytorch_vision_deeplabv3_resnet101/
 
-https://github.com/yassouali/pytorch-segmentation/blob/master/models/deeplabv3_plus.py [PT] [1k stars](Good)
+https://github.com/yassouali/pytorch-segmentation/blob/master/models/deeplabv3_plus.py [PT] [1k stars] [Good]
 
 https://github.com/jfzhang95/pytorch-deeplab-xception
 
