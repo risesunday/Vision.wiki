@@ -20,6 +20,8 @@ https://wooono.tistory.com/267
 
 CGNet
 
+https://github.com/wutianyiRosun/CGNet
+
 HRNet
 
 Fast-SCNN
