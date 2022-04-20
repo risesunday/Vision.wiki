@@ -17,3 +17,7 @@ https://arxiv.org/abs/2012.12877
 Swin Transformer
 
 https://arxiv.org/abs/2103.14030
+
+Survey
+
+https://arxiv.org/pdf/2101.01169.pdf
