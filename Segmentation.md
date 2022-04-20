@@ -24,12 +24,17 @@ https://github.com/wutianyiRosun/CGNet [PT] [Good]
 
 HRNet
 
+https://arxiv.org/abs/1908.07919
+
 Fast-SCNN
 
-HRNet
+https://arxiv.org/pdf/1902.04502.pdf
 
 Panopic FPN
 
+https://arxiv.org/abs/1901.02446
+
+https://github.com/Angzz/panoptic-fpn-gluon
 
 Seg-L
 
