@@ -68,4 +68,8 @@ https://jisuhan.tistory.com/entry/CNN-ResNet50-%ED%86%BA%EC%95%84%EB%B3%B4%EA%B8
 
 https://gaussian37.github.io/dl-concept-mobilenet_v2/
 
+[YOLO V4]
+
+https://github.com/AlexeyAB/darknet
+
 
