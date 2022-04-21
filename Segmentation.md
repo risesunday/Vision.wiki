@@ -45,3 +45,5 @@ SETR-L MLA
 [Reference List] 
 
 https://githubhot.com/repo/yaodongC/awesome-semantic-segmentation
+
+https://github.com/open-mmlab/mmsegmentation
