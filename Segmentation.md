@@ -38,6 +38,8 @@ https://github.com/Angzz/panoptic-fpn-gluon
 
 HMS
 
+https://github.com/NVIDIA/semantic-segmentation
+
 EfficientPS
 
 https://github.com/DeepSceneSeg/EfficientPS
