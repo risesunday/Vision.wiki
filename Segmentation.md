@@ -36,6 +36,16 @@ https://arxiv.org/abs/1901.02446
 
 https://github.com/Angzz/panoptic-fpn-gluon
 
+HMS
+
+EfficientPS
+
+https://github.com/DeepSceneSeg/EfficientPS
+
+Panoptic Deeplab
+
+https://github.com/bowenc0221/panoptic-deeplab
+
 Seg-L
 
 Swin-L UperNet
