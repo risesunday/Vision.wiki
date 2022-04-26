@@ -72,4 +72,8 @@ https://gaussian37.github.io/dl-concept-mobilenet_v2/
 
 https://github.com/AlexeyAB/darknet
 
+[CenterNetV2]
+
+https://paperswithcode.com/paper/probabilistic-two-stage-detection
+
 
