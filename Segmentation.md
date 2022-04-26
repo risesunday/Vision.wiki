@@ -1,5 +1,3 @@
-Segmentation
-
 deeplabv3_plus
 
 https://keras.io/examples/vision/deeplabv3_plus/ [TF]
