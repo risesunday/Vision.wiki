@@ -32,6 +32,10 @@ https://gaussian37.github.io/dl-pytorch-observe/
 
 https://underflow101.tistory.com/38?category=826164
 
+[ONNX]
+
+https://tutorials.pytorch.kr/advanced/super_resolution_with_onnxruntime.html
+
 ================================================
 
 docker 
