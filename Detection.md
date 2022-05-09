@@ -74,6 +74,10 @@ https://github.com/AlexeyAB/darknet (TF)
 
 https://github.com/Tianxiaomo/pytorch-YOLOv4 (PT)
 
+[YOLO X]
+
+https://github.com/Megvii-BaseDetection/YOLOX
+
 [CenterNetV2]
 
 https://paperswithcode.com/paper/probabilistic-two-stage-detection
