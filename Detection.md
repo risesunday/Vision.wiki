@@ -70,7 +70,8 @@ https://gaussian37.github.io/dl-concept-mobilenet_v2/
 
 [YOLO V4]
 
-https://github.com/AlexeyAB/darknet
+https://github.com/AlexeyAB/darknet (TF)
+https://github.com/Tianxiaomo/pytorch-YOLOv4 (PT)
 
 [CenterNetV2]
 
