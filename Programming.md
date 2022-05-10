@@ -14,3 +14,5 @@ Temporary
 https://life-with-coding.tistory.com/305
 
 https://docs.microsoft.com/ko-kr/cpp/cpp/lambda-expressions-in-cpp?view=msvc-170
+
+http://www.iamroot.org/xe/index.php?mid=Kernel&document_srl=21270
