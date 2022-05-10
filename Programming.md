@@ -8,3 +8,9 @@ https://www.lainyzine.com/ko/article/git-clone-command/
 C++
 
 https://modoocode.com/135
+
+Temporary
+
+https://life-with-coding.tistory.com/305
+
+https://docs.microsoft.com/ko-kr/cpp/cpp/lambda-expressions-in-cpp?view=msvc-170
