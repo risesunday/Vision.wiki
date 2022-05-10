@@ -45,6 +45,8 @@ https://github.com/AlexeyAB/darknet
 
 https://github.com/pjreddie/darknet
 
+https://jjeamin.github.io/darknet_book/part1_paper/yolov4.html
+
 mobilenetv2
 
 TF  https://www.tensorflow.org/api_docs/python/tf/keras/applications/mobilenet_v2/MobileNetV2?hl=ko
