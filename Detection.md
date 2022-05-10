@@ -1,5 +1,7 @@
 Detection
 
+https://github.com/rwightman/pytorch-image-models
+
 
 [SSD-Pytorch]
 
