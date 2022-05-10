@@ -1,7 +1,10 @@
 Detection
 
+https://github.com/open-mmlab/mmdetection
+
 https://github.com/rwightman/pytorch-image-models
 
+https://github.com/PaddlePaddle/PaddleDetection
 
 [SSD-Pytorch]
 
