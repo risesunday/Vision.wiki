@@ -10,13 +10,15 @@ https://pytorch.kr/hub/pytorch_vision_deeplabv3_resnet101/
 
 https://github.com/yassouali/pytorch-segmentation/blob/master/models/deeplabv3_plus.py [PT] [1k stars] [Good]
 
+https://eda-ai-lab.tistory.com/598?category=820209 [PT]
+
 https://github.com/jfzhang95/pytorch-deeplab-xception
 
 https://github.com/NVIDIA/semantic-segmentation
 
 https://wooono.tistory.com/267
 
-https://eda-ai-lab.tistory.com/598?category=820209
+https://github.com/VainF/DeepLabV3Plus-Pytorch
 
 CGNet
 
