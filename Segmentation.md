@@ -16,6 +16,8 @@ https://github.com/NVIDIA/semantic-segmentation
 
 https://wooono.tistory.com/267
 
+https://eda-ai-lab.tistory.com/596?category=820209
+
 CGNet
 
 https://github.com/wutianyiRosun/CGNet [PT] [Good]
