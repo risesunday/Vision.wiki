@@ -9,6 +9,13 @@ C++
 
 https://modoocode.com/135
 
+
+CMake
+https://gist.github.com/dongbum/d1d49e38a20f9cf52ea39f9ce2702160
+
+
+https://blackinkgj.github.io/shell-program/
+
 Temporary
 
 https://life-with-coding.tistory.com/305
@@ -18,3 +25,4 @@ https://docs.microsoft.com/ko-kr/cpp/cpp/lambda-expressions-in-cpp?view=msvc-170
 http://www.iamroot.org/xe/index.php?mid=Kernel&document_srl=21270
 
 https://docs.microsoft.com/ko-kr/cpp/cpp/examples-of-lambda-expressions?view=msvc-170
+
