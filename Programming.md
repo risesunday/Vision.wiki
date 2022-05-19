@@ -11,9 +11,12 @@ https://modoocode.com/135
 
 
 CMake
+
 https://gist.github.com/dongbum/d1d49e38a20f9cf52ea39f9ce2702160
 
 Shell
+
+https://www.joedog.org/articles-cheat-sheet/
 https://blackinkgj.github.io/shell-program/
 
 Temporary
