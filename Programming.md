@@ -12,6 +12,8 @@ https://modoocode.com/135
 
 CMake
 
+https://cgold.readthedocs.io/en/latest/
+
 https://gist.github.com/dongbum/d1d49e38a20f9cf52ea39f9ce2702160
 
 Shell
