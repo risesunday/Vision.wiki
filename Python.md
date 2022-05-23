@@ -1,5 +1,9 @@
 Python
 
+Python 3 DoC
+
+https://docs.python.org/ko/3/library/
+
 점프 투 파이썬
 
 https://wikidocs.net/28
