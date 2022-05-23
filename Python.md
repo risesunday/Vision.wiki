@@ -1,5 +1,3 @@
-Python
-
 Python 3 DoC
 
 https://docs.python.org/ko/3/library/
