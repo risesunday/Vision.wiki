@@ -20,3 +20,8 @@ https://zetawiki.com/wiki/%ED%8C%8C%EC%9D%B4%EC%8D%AC_%ED%8A%9C%ED%86%A0%EB%A6%A
 
 
 https://dojang.io/mod/page/view.php?id=2378
+
+기타 [Pytorch] Tensor에서 혼동되는 여러 메서드와 함수
+
+https://subinium.github.io/pytorch-Tensor-Variable/
+
