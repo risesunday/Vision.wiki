@@ -4,6 +4,8 @@ https://pytorch.org/tutorials/
 
 https://076923.github.io/posts/Python-pytorch-1/
 
+https://wikidocs.net/52846 (Pytorch로 시작하는 딥러닝 입문)
+
 https://gaussian37.github.io/dl-pytorch-snippets/ (pytorch 기본 문법 및 코드, 팁 snippet)
 
 https://wikidocs.net/book/2788
