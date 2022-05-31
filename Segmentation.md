@@ -24,6 +24,10 @@ https://wooono.tistory.com/267
 
 https://github.com/VainF/DeepLabV3Plus-Pytorch
 
+DeeplabV3
+
+https://github.com/risesunday/deeplabv3
+
 CGNet
 
 https://github.com/wutianyiRosun/CGNet [PT] [Good]
