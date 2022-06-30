@@ -8,6 +8,8 @@ https://github.com/PaddlePaddle/PaddleDetection
 
 [SSD-Pytorch]
 
+https://github.com/onnx/models/tree/main/vision/classification/resnet/model [onnx]
+
 https://github.com/NVIDIA/DeepLearningExamples/tree/master/PyTorch/Detection/SSD
 
 https://github.com/uvipen/SSD-pytorch/
