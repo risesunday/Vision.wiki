@@ -16,6 +16,7 @@ https://modelzoo.co/framework/pytorch
 
 https://github.com/ruotianluo/pytorch-faster-rcnn
 
+https://github.com/lufficc/SSD [SDD + MobilNetV2/V3, EfficientNet-B3]
 
 https://junha1125.github.io/blog/artificial-intelligence/2021-01-29-SSDwithCode/ (Pytorch - Blog)
 
