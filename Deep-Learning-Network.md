@@ -1,6 +1,9 @@
 Deep Learning Network
 
-https://github.com/onnx/models/tree/main/vision/classification/resnet/model [onnx]
+[onnx]
+
+https://github.com/onnx/models/tree/main/vision/classification/resnet/model 
+
 ResNet
 
 https://pytorch.org/vision/stable/_modules/torchvision/models/resnet.html
