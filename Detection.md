@@ -92,6 +92,10 @@ https://github.com/Tianxiaomo/pytorch-YOLOv4 (PT)
 
 https://github.com/Megvii-BaseDetection/YOLOX
 
+[YOLO V6]
+
+https://github.com/meituan/YOLOv6/tree/main/deploy/OpenVINO
+
 [CenterNetV2]
 
 https://paperswithcode.com/paper/probabilistic-two-stage-detection
