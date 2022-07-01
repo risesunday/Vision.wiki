@@ -8,6 +8,9 @@ https://github.com/PaddlePaddle/PaddleDetection
 
 [SSD-Pytorch]
 
+https://github.com/cjf8899/SSD_ResNet_Pytorch [SSD + ResNet101]
+
+https://github.com/lufficc/SSD [SSD + MobilNetV2/V3, EfficientNet-B3]
 
 https://github.com/NVIDIA/DeepLearningExamples/tree/master/PyTorch/Detection/SSD
 
@@ -19,7 +22,7 @@ https://modelzoo.co/framework/pytorch
 
 https://github.com/ruotianluo/pytorch-faster-rcnn
 
-https://github.com/lufficc/SSD [SDD + MobilNetV2/V3, EfficientNet-B3]
+
 
 https://junha1125.github.io/blog/artificial-intelligence/2021-01-29-SSDwithCode/ (Pytorch - Blog)
 
