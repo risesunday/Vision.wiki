@@ -50,7 +50,9 @@ https://github.com/uvipen/SSD-pytorch/
 
 Yolov3-Yolov4-image
 
-https://deep-learning-study.tistory.com/568 [설명 + pytorch 코드]
+https://deep-learning-study.tistory.com/568 [ YoloV3 설명 + pytorch 코드]
+
+https://github.com/WongKinYiu/ScaledYOLOv4 [ Pytorch ]
 
 https://github.com/RichardMinsooGo-ML/TF2.0-Yolov3-Yolov4-image [TF]
 
