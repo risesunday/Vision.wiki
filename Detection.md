@@ -50,6 +50,8 @@ https://github.com/uvipen/SSD-pytorch/
 
 Yolov3-Yolov4-image
 
+https://github.com/Seonghoon-Yu/AI_Paper_Review/blob/master/Object_Detection/YOLOv3(2018).ipynb [ pytorch ] 
+
 https://github.com/eriklindernoren/PyTorch-YOLOv3 [ Pytorch ]
 
 https://deep-learning-study.tistory.com/568 [ YoloV3 설명 + pytorch 코드]
