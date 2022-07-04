@@ -50,15 +50,15 @@ https://github.com/uvipen/SSD-pytorch/
 
 Yolov3-Yolov4-image
 
-https://deep-learning-study.tistory.com/568 [설명 + 코드]
+https://deep-learning-study.tistory.com/568 [설명 + pytorch 코드]
 
-TF https://github.com/RichardMinsooGo-ML/TF2.0-Yolov3-Yolov4-image
+https://github.com/RichardMinsooGo-ML/TF2.0-Yolov3-Yolov4-image [TF]
 
-https://github.com/AlexeyAB/darknet
+https://github.com/AlexeyAB/darknet [c, python]
 
-https://github.com/pjreddie/darknet
+https://github.com/pjreddie/darknet [c, python]
 
-https://jjeamin.github.io/darknet_book/part1_paper/yolov4.html
+https://jjeamin.github.io/darknet_book/part1_paper/yolov4.html [c, python]
 
 mobilenetv2
 
