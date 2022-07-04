@@ -58,6 +58,8 @@ https://github.com/pjreddie/darknet
 
 https://jjeamin.github.io/darknet_book/part1_paper/yolov4.html
 
+https://deep-learning-study.tistory.com/568 [설명 + 코드]
+
 mobilenetv2
 
 TF  https://www.tensorflow.org/api_docs/python/tf/keras/applications/mobilenet_v2/MobileNetV2?hl=ko
