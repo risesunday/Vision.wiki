@@ -1,5 +1,7 @@
 Detection
 
+https://wikidocs.net/163583 (관련 책)
+
 https://github.com/open-mmlab/mmdetection
 
 https://github.com/rwightman/pytorch-image-models
