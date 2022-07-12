@@ -22,6 +22,10 @@ Swin Transformer
 
 https://arxiv.org/abs/2103.14030
 
+Convnext
+
+https://arxiv.org/pdf/2201.03545.pdf
+
 Survey
 
 https://arxiv.org/pdf/2101.01169.pdf
