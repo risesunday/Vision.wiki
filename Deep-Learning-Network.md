@@ -8,17 +8,17 @@ ResNet
 
 https://pytorch.org/vision/stable/_modules/torchvision/models/resnet.html
 
-[Transformer]
+[[Transformer]]
 
-ViT
+[ViT]
 
 https://arxiv.org/abs/2010.11929
 
-DeiT
+[DeiT]
 
 https://arxiv.org/abs/2012.12877
 
-Swin Transformer
+[Swin Transformer]
 
 https://arxiv.org/pdf/2103.14030.pdf [논문]
 
