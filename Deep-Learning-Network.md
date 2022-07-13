@@ -20,11 +20,27 @@ https://arxiv.org/abs/2012.12877
 
 Swin Transformer
 
-https://arxiv.org/abs/2103.14030
+https://arxiv.org/pdf/2103.14030.pdf [논문]
 
-Convnext
+https://visionhong.tistory.com/31 [설명]
+
+https://github.com/berniwal/swin-transformer-pytorch/blob/master/swin_transformer_pytorch/swin_transformer.py
+
+https://github.com/microsoft/Swin-Transformer [Pytorch 공식]
+
+[ convnext ] ['22. FAIR ]
 
 https://arxiv.org/pdf/2201.03545.pdf
+
+https://github.com/facebookresearch/ConvNeXt/blob/main/models/convnext.py
+
+https://deeesp.github.io/deep%20learning/DL-Activation-Functions/ (activiation - GELU 포함
+
+[SST] ['22. CVPR] [Waymo Best ? ] [ Lidar ] Embracing Single Stride 3D Object Detector with Sparse Transformer
+
+https://arxiv.org/pdf/2112.06375v1.pdf
+
+https://github.com/tusimple/sst
 
 Survey
 
