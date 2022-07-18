@@ -1,5 +1,7 @@
 Pytorch
 
+https://greeksharifa.github.io/pytorch/2018/11/10/pytorch-usage-03-How-to-Use-PyTorch/ [간단 설명]
+
 https://pytorch.org/tutorials/
 
 https://076923.github.io/posts/Python-pytorch-1/
