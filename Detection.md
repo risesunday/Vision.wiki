@@ -12,6 +12,8 @@ https://github.com/PaddlePaddle/PaddleDetection
 
 https://taeu.github.io/paper/deeplearning-paper-ssd/ (SSD Blog - 이론 정리)
 
+https://herbwood.tistory.com/15
+
 https://github.com/cjf8899/SSD_ResNet_Pytorch [SSD + ResNet101]
 
 https://github.com/lufficc/SSD [SSD + MobilNetV2/V3, EfficientNet-B3]
