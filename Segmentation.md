@@ -1,3 +1,7 @@
+SegFormer
+
+https://github.com/NVlabs/SegFormer
+
 U-Net
 
 https://velog.io/@jarvis_geun/U-Net-%EC%8B%A4%EC%8A%B5
