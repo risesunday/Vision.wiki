@@ -1,3 +1,7 @@
+mIoU 
+
+https://medium.com/@cyborg.team.nitr/miou-calculation-4875f918f4cb
+
 SegFormer
 
 https://github.com/NVlabs/SegFormer
