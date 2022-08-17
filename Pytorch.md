@@ -47,6 +47,10 @@ torchvision.models.__dict__[OO] 예시 <= Deeplabv3+ 코드 modeling에서 활�
 
 https://www.programcreek.com/python/example/108012/torchvision.models.__dict__
 
+함수에서 __dict__
+
+https://kukuta.tistory.com/321
+
 파라미터 언패킹 (cf. dict는 **를 앞에 붙여 keyword argument 형태로 전달)
 
 https://kukuta.tistory.com/317
