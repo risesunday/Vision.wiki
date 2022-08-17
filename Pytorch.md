@@ -42,6 +42,10 @@ https://underflow101.tistory.com/38?category=826164
 
 https://tutorials.pytorch.kr/advanced/super_resolution_with_onnxruntime.html
 
+[Tips] 
+torchvision.models.__dict__[OO] 예시 <= Deeplabv3+ 코드 modeling에서 활용됨 
+https://www.programcreek.com/python/example/108012/torchvision.models.__dict__
+
 ================================================
 
 docker 
