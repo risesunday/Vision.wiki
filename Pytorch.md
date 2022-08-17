@@ -44,7 +44,12 @@ https://tutorials.pytorch.kr/advanced/super_resolution_with_onnxruntime.html
 
 [Tips] 
 torchvision.models.__dict__[OO] 예시 <= Deeplabv3+ 코드 modeling에서 활용됨 
+
 https://www.programcreek.com/python/example/108012/torchvision.models.__dict__
+
+파라미터 언패킹 (cf. dict는 **를 앞에 붙여 keyword argument 형태로 전달)
+
+https://kukuta.tistory.com/317
 
 ================================================
 
