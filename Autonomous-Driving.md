@@ -4,7 +4,8 @@ https://github.com/MaybeShewill-CV/lanenet-lane-detection
 
 HybridNets: End2End Perception Network https://github.com/datvuthanh/HybridNets
 
-https://arxiv.org/pdf/2208.11434.pdf
+YOLOPv2 https://arxiv.org/pdf/2208.11434.pdf
+
 Tesla AI Day 2021 - Transformer 포함 
 
 https://saneryee-studio.medium.com/deep-understanding-tesla-fsd-part-2-vector-space-2964bfc10b17
