@@ -19,7 +19,19 @@ BEVfusion-e https://www.nuscenes.org/object-detection 1위 ?
 https://chul2-ing.tistory.com/74
 
 Database
-[1.1 BDD100K] https://chul2-ing.tistory.com/74#---%--BDD---K)
+
+[1.1 BDD100K]
+
 bdd100k 공식 사이트 : https://www.bdd100k.com/
 
 깃허브 주소 : https://github.com/bdd100k/bdd100k
+
+[1.2 nuScenes]
+
+nuScenes 공식 사이트 : https://www.nuscenes.org/
+
+[1.3 Waymo 오픈 데이터셋]
+
+공식 사이트 : https://waymo.com/open
+
+github 주소 : https://github.com/waymo-research/waymo-open-dataset
