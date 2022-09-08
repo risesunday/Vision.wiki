@@ -30,7 +30,7 @@ https://github.com/NVIDIA/semantic-segmentation
 
 https://wooono.tistory.com/267
 
-https://github.com/VainF/DeepLabV3Plus-Pytorch
+https://github.com/VainF/DeepLabV3Plus-Pytorch [PT] [Working]
 
 DeeplabV3
 
