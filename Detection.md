@@ -54,6 +54,8 @@ https://github.com/uvipen/SSD-pytorch/
 
 Yolov3-Yolov4-image
 
+https://wikidocs.net/163607 [Good]
+
 https://github.com/Seonghoon-Yu/AI_Paper_Review/blob/master/Object_Detection/YOLOv3(2018).ipynb [ pytorch ] 
 
 https://github.com/eriklindernoren/PyTorch-YOLOv3 [ Pytorch ]
