@@ -5,3 +5,7 @@ https://github.com/yganalyst/daily-algorithm/tree/main/book
 [논문리뷰]NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis 리뷰
 
 https://velog.io/@minkyu4506/NeRF-Representing-Scenes-asNeural-Radiance-Fields-for-View-Synthesis-%EB%A6%AC%EB%B7%B0
+
+[컴퓨터 비전 논문] - FlowNet 2.0
+
+https://velog.io/@yoorachoi/FlowNet2-%EB%85%BC%EB%AC%B8-%EC%9A%94%EC%95%BD-%EB%B0%8F-%EA%B0%9C%EB%85%90-%EC%A0%95%EB%A6%AC
