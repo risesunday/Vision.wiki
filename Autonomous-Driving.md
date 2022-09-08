@@ -17,3 +17,9 @@ BEVfusion-e https://www.nuscenes.org/object-detection 1위 ?
 논문: https://arxiv.org/pdf/2205.13542.pdf\
 
 https://chul2-ing.tistory.com/74
+
+Database
+[1.1 BDD100K] https://chul2-ing.tistory.com/74#---%--BDD---K)
+bdd100k 공식 사이트 : https://www.bdd100k.com/
+
+깃허브 주소 : https://github.com/bdd100k/bdd100k
