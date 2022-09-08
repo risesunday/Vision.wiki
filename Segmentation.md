@@ -36,6 +36,10 @@ DeeplabV3
 
 https://github.com/risesunday/deeplabv3
 
+PSPNet
+
+https://github.com/hszhao/semseg/tree/master/model
+
 CGNet
 
 https://github.com/wutianyiRosun/CGNet [PT] [Good]
