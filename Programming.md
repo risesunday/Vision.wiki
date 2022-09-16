@@ -20,7 +20,7 @@ https://gist.github.com/dongbum/d1d49e38a20f9cf52ea39f9ce2702160
 
 https://www.tuwlab.com/27260
 
-Shell
+[리눅스-Shell]
 
 https://12bme.tistory.com/243?category=682900
 
