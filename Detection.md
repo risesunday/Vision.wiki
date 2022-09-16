@@ -104,7 +104,6 @@ https://github.com/AlexeyAB/darknet (TF)
 
 https://github.com/Tianxiaomo/pytorch-YOLOv4 (PT)
 
-https://github.com/LucasSloan/darknet (AlexeyAB로 부터 받아서 수정, Training 자세히)
 
 [YOLO X]
 
