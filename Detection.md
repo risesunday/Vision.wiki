@@ -72,6 +72,7 @@ https://github.com/pjreddie/darknet [c, python]
 
 https://jjeamin.github.io/darknet_book/part1_paper/yolov4.html [c, python]
 
+
 mobilenetv2
 
 TF  https://www.tensorflow.org/api_docs/python/tf/keras/applications/mobilenet_v2/MobileNetV2?hl=ko
@@ -97,9 +98,13 @@ https://gaussian37.github.io/dl-concept-mobilenet_v2/
 
 [YOLO V4]
 
+https://github.com/WongKinYiu/PyTorch_YOLOv4 
+
 https://github.com/AlexeyAB/darknet (TF)
 
 https://github.com/Tianxiaomo/pytorch-YOLOv4 (PT)
+
+https://github.com/LucasSloan/darknet (AlexeyAB로 부터 받아서 수정, Training 자세히)
 
 [YOLO X]
 
