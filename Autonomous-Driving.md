@@ -26,6 +26,8 @@ bdd100k 공식 사이트 : https://www.bdd100k.com/
 
 깃허브 주소 : https://github.com/bdd100k/bdd100k
 
+https://github.com/SysCV/bdd100k-models
+
 [1.2 nuScenes]
 
 nuScenes 공식 사이트 : https://www.nuscenes.org/
