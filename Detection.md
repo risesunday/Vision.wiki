@@ -114,6 +114,10 @@ https://github.com/Megvii-BaseDetection/YOLOX
 
 https://github.com/meituan/YOLOv6/tree/main/deploy/OpenVINO
 
+[YOLO V7]
+
+https://github.com/WongKinYiu/yolov7
+
 [CenterNetV2]
 
 https://paperswithcode.com/paper/probabilistic-two-stage-detection
