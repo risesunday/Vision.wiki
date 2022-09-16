@@ -22,6 +22,8 @@ https://www.tuwlab.com/27260
 
 Shell
 
+https://12bme.tistory.com/243?category=682900
+
 https://www.joedog.org/articles-cheat-sheet/
 
 https://blackinkgj.github.io/shell-program/
