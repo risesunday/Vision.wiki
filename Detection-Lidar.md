@@ -1,3 +1,7 @@
+Complex YOLOv3
+
+https://github.com/ghimiredhikura/Complex-YOLOv3
+
 Complex-YOLOv4
 
 https://github.com/maudzung/Complex-YOLOv4-Pytorch
