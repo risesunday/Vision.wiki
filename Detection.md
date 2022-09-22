@@ -106,6 +106,12 @@ https://github.com/Tianxiaomo/pytorch-YOLOv4 (PT)
 
 https://velog.io/@jhlee508/Object-Detection-YOLOv4-Darknet-%ED%95%99%EC%8A%B5%ED%95%98%EC%97%AC-Custom-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9D%B8%EC%8B%9D-%EB%AA%A8%EB%8D%B8-%EB%A7%8C%EB%93%A4%EA%B8%B0-feat.-AlexeyABdarknet
 
+[YOLOv5]
+
+https://github.com/ultralytics/yolov5
+
+https://docs.ultralytics.com/tutorials/train-custom-datasets/
+
 [YOLO X]
 
 https://github.com/Megvii-BaseDetection/YOLOX
