@@ -112,6 +112,7 @@ https://github.com/ultralytics/yolov5
 
 https://docs.ultralytics.com/tutorials/train-custom-datasets/
 
+
 [YOLO X]
 
 https://github.com/Megvii-BaseDetection/YOLOX
