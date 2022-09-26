@@ -14,6 +14,10 @@ https://github.com/ghimiredhikura/Complex-YOLOv3
 
 https://arxiv.org/pdf/1803.06199.pdf
 
+Deepfusion
+
+https://hsejun07.tistory.com/101
+
 Cylinder3D
 
 https://github.com/xinge008/Cylinder3D
@@ -24,11 +28,35 @@ https://github.com/chanlilong/4D_NET_pytorch
 
 https://github.com/open-mmlab/OpenPCDet
 
+3DSSD
+
+https://arxiv.org/pdf/2002.10187.pdf
+
+CIA-SSD
+
+https://github.com/Vegeta2020/CIA-SSD
+
+https://arxiv.org/pdf/2012.03015.pdf
+
 SE-SSD
+
+https://github.com/Vegeta2020/SE-SSD
 
 SA-SSD
 
+https://www4.comp.polyu.edu.hk/~cslzhang/paper/SA-SSD.pdf
+
+https://dh87.tistory.com/5
+
+3D-CVF 20 ECCV
+
+https://github.com/rasd3/3D-CVF/
+
+https://frogbam07.tistory.com/34?category=533889
+
 PointPillar
+
+https://talktato.tistory.com/15?category=1069578
 
 SECOND
 
@@ -40,9 +68,13 @@ Center-based 3D Object Detection and Tracking
 
 https://arxiv.org/pdf/2006.11275.pdf
 
+https://dh87.tistory.com/1?category=946743
+
 [Survey]
 
-Deep learning for LiDAR-only and LiDAR-fusion 3D perception: a survey https://intellrobot.com/article/view/4825
+Deep learning for LiDAR-only and LiDAR-fusion 3D perception: a survey 
+
+https://intellrobot.com/article/view/4825
 
 https://jjuke-brain.tistory.com/45?category=956168
 
