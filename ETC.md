@@ -6,6 +6,10 @@ Fusing batch normalization and convolution in runtime
 
 https://nenadmarkus.com/p/fusing-batchnorm-and-conv/
 
+[컴파일러]
+
+https://ettrends.etri.re.kr/ettrends/189/0905189004/032-042_%EA%B9%80%EC%A7%84%EA%B7%9C.pdf
+
 [논문리뷰]NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis 리뷰
 
 https://velog.io/@minkyu4506/NeRF-Representing-Scenes-asNeural-Radiance-Fields-for-View-Synthesis-%EB%A6%AC%EB%B7%B0
