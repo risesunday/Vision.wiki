@@ -8,6 +8,10 @@ https://github.com/rwightman/pytorch-image-models
 
 https://github.com/PaddlePaddle/PaddleDetection
 
+EfficientDet
+
+https://github.com/rwightman/efficientdet-pytorch/blob/master/effdet/efficientdet.py
+
 [SSD-Pytorch]
 
 https://taeu.github.io/paper/deeplearning-paper-ssd/ (SSD Blog - 이론 정리)
