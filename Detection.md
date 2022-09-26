@@ -112,7 +112,6 @@ https://github.com/ultralytics/yolov5
 
 https://docs.ultralytics.com/tutorials/train-custom-datasets/
 
-
 [YOLO X]
 
 https://github.com/Megvii-BaseDetection/YOLOX
@@ -121,8 +120,13 @@ https://github.com/Megvii-BaseDetection/YOLOX
 
 https://github.com/meituan/YOLOv6/tree/main/deploy/OpenVINO
 
+[Scaled YOLOv4]
+
+https://github.com/WongKinYiu/ScaledYOLOv4
+
 [YOLO V7]
 
+https://arxiv.org/pdf/2207.02696.pdf
 https://github.com/WongKinYiu/yolov7
 
 [CenterNetV2]
