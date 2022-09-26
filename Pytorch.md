@@ -42,6 +42,8 @@ https://underflow101.tistory.com/38?category=826164
 
 https://tutorials.pytorch.kr/advanced/super_resolution_with_onnxruntime.html
 
+https://pytorch.org/docs/stable/onnx.html#avoiding-pitfalls
+
 [Tips] 
 torchvision.models.__dict__[OO] 예시 <= Deeplabv3+ 코드 modeling에서 활용됨 
 
