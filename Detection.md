@@ -76,6 +76,7 @@ https://github.com/pjreddie/darknet [c, python]
 
 https://jjeamin.github.io/darknet_book/part1_paper/yolov4.html [c, python]
 
+https://pyimagesearch.com/2022/04/04/introduction-to-the-yolo-family/
 
 mobilenetv2
 
