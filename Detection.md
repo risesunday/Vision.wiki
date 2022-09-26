@@ -124,6 +124,8 @@ https://github.com/meituan/YOLOv6/tree/main/deploy/OpenVINO
 
 https://github.com/WongKinYiu/ScaledYOLOv4
 
+https://blog.mindkosh.com/benchmarking-scaledyolov4-on-citypersons-dataset/
+
 [YOLO V7]
 
 https://arxiv.org/pdf/2207.02696.pdf
