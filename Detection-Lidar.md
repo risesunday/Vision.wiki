@@ -14,6 +14,8 @@ https://github.com/ghimiredhikura/Complex-YOLOv3
 
 https://arxiv.org/pdf/1803.06199.pdf
 
+https://youngil.tistory.com/m/59
+
 Deepfusion
 
 https://hsejun07.tistory.com/101
@@ -27,6 +29,10 @@ https://github.com/xinge008/Cylinder3D
 https://github.com/chanlilong/4D_NET_pytorch
 
 https://github.com/open-mmlab/OpenPCDet
+
+Center-based 3D Object Detection and Tracking
+
+https://arxiv.org/pdf/2006.11275.pdf
 
 3DSSD
 
@@ -77,6 +83,8 @@ Deep learning for LiDAR-only and LiDAR-fusion 3D perception: a survey
 https://intellrobot.com/article/view/4825
 
 https://jjuke-brain.tistory.com/45?category=956168
+
+Exploring Point-BEV Fusion for 3D Point Cloud Object Tracking with Transformer https://arxiv.org/pdf/2208.05216.pdf
 
 [라이다] 
 
