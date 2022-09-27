@@ -12,6 +12,8 @@ EfficientDet
 
 https://github.com/rwightman/efficientdet-pytorch/blob/master/effdet/efficientdet.py
 
+https://github.com/NVIDIA/DeepLearningExamples/tree/master/PyTorch/Detection/Efficientdet
+
 [SSD-Pytorch]
 
 https://taeu.github.io/paper/deeplearning-paper-ssd/ (SSD Blog - 이론 정리)
