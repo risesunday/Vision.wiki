@@ -34,6 +34,9 @@ https://github.com/ruotianluo/pytorch-faster-rcnn
 
 https://junha1125.github.io/blog/artificial-intelligence/2021-01-29-SSDwithCode/ (Pytorch - Blog)
 
+[RetinaNet][ResNet+FPN]
+
+https://github.com/NVIDIA/retinanet-examples
 
 [Torch vision]
 
