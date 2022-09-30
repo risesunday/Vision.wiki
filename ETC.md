@@ -20,3 +20,6 @@ https://velog.io/@yoorachoi/FlowNet2-%EB%85%BC%EB%AC%B8-%EC%9A%94%EC%95%BD-%EB%B
 
 [Docker]
 https://gzupark.dev/blog/A-guide-to-make-the-reproducible-environment-using-the-Docker-for-deep-learning-researcher/#%EA%B7%B8%EB%9E%98%ED%94%BD%EC%B9%B4%EB%93%9C-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84-%EC%84%A4%EC%B9%98
+
+[Linux]
+Killed 원인 확인 : dmesg - e
