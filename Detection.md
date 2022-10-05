@@ -42,6 +42,8 @@ https://github.com/ShuangXieIrene/ssds.pytorch (SSD, FPN, pytorch)
 
 https://github.com/NVIDIA/retinanet-examples
 
+https://github.com/yhenon/pytorch-retinanet
+
 [Torch vision]
 
 https://github.com/pytorch/vision/blob/main/torchvision/models/detection/rpn.py
@@ -147,4 +149,11 @@ https://github.com/WongKinYiu/yolov7
 
 https://paperswithcode.com/paper/probabilistic-two-stage-detection
 
+[[ 3D Detection ]]
+
+[FCOS3D]
+
+https://openaccess.thecvf.com/content/ICCV2021W/3DODI/papers/Wang_FCOS3D_Fully_Convolutional_One-Stage_Monocular_3D_Object_Detection_ICCVW_2021_paper.pdf
+
+https://github.com/open-mmlab/mmdetection3d/blob/master/configs/fcos3d/README.md
 
