@@ -8,6 +8,12 @@ ResNet
 
 https://pytorch.org/vision/stable/_modules/torchvision/models/resnet.html
 
+MobileNet
+
+EfficientNet
+
+RegNet
+
 [[Transformer]]
 
 [ViT]
