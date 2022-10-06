@@ -37,3 +37,6 @@ nuScenes 공식 사이트 : https://www.nuscenes.org/
 공식 사이트 : https://waymo.com/open
 
 github 주소 : https://github.com/waymo-research/waymo-open-dataset
+
+기타.
+https://hnsuk.tistory.com/25?category=958494
