@@ -6,6 +6,8 @@ https://github.com/mit-han-lab/bevfusion
 
 Complex-YOLOv4
 
+https://github.com/AlexeyAB/Complex-YOLOv4-Pytorch
+
 https://github.com/maudzung/Complex-YOLOv4-Pytorch
 
 Complex YOLOv3
