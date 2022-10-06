@@ -38,3 +38,8 @@ http://www.iamroot.org/xe/index.php?mid=Kernel&document_srl=21270
 
 https://docs.microsoft.com/ko-kr/cpp/cpp/examples-of-lambda-expressions?view=msvc-170
 
+QNX - Microkernel in Operating Systems
+
+https://github.com/kkhoot/PAA
+
+
