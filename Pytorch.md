@@ -28,6 +28,8 @@ conv2d(in_ch, out_ch, kernel size, stride, padding)
 
 https://076923.github.io/posts/Python-pytorch-10/
 
+https://justkode.kr/deep-learning/pytorch-save (저장/불러오기)
+
 [Pytorch - Pretrained 보기]
 
 https://deep-learning-study.tistory.com/476
