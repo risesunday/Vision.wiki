@@ -44,6 +44,8 @@ https://github.com/NVIDIA/retinanet-examples
 
 https://github.com/yhenon/pytorch-retinanet
 
+https://pytorch.org/vision/stable/_modules/torchvision/models/detection/retinanet.html#retinanet_resnet50_fpn_v2
+
 [Torch vision]
 
 https://github.com/pytorch/vision/blob/main/torchvision/models/detection/rpn.py
