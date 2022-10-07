@@ -8,7 +8,23 @@ ResNet
 
 https://pytorch.org/vision/stable/_modules/torchvision/models/resnet.html
 
-MobileNet
+MobileNetv1
+
+https://arxiv.org/pdf/1704.04861.pdf
+
+MobileNetv2
+
+https://arxiv.org/pdf/1801.04381.pdf
+
+MobileNetv3
+
+https://arxiv.org/pdf/1905.02244.pdf
+
+https://housekdk.gitbook.io/ml/ml/deployment/mobilenet
+
+Squeeze-and-Excitation Networks
+
+https://arxiv.org/pdf/1709.01507.pdf
 
 EfficientNet
 
