@@ -48,6 +48,8 @@ https://pytorch.org/vision/stable/_modules/torchvision/models/detection/retinane
 
 https://github.com/fizyr/keras-retinanet/blob/main/keras_retinanet/models/retinanet.py 
 
+https://github.com/ShuangXieIrene/ssds.pytorch
+
 [Torch vision]
 
 https://github.com/pytorch/vision/blob/main/torchvision/models/detection/rpn.py
