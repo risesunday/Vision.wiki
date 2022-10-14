@@ -46,6 +46,8 @@ https://underflow101.tistory.com/38?category=826164
 
 https://tutorials.pytorch.kr/intermediate/dist_tuto.html
 
+https://hongl.tistory.com/291
+
 [ONNX]
 
 https://tutorials.pytorch.kr/advanced/super_resolution_with_onnxruntime.html
