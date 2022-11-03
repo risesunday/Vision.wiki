@@ -19,6 +19,7 @@ https://github.com/facebookresearch/dino
 ODIN 
 
 https://arxiv.org/abs/2203.08777
+https://arxiv.org/pdf/2203.08777v3.pdf
 
 BEIT
 
