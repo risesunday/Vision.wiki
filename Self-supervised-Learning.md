@@ -4,6 +4,8 @@ https://gidariss.github.io/ssl-on-wheels-eccv2022/
 
 https://feichtenhofer.github.io/eccv2022-ssl-tutorial/
 
+https://velog.io/@sjinu/Self-supervised-learning-in-Computer-Vision
+
 SimCLR
 
 MoCo
