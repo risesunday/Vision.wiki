@@ -4,6 +4,10 @@ https://arxiv.org/pdf/2205.13542.pdf
 
 https://github.com/mit-han-lab/bevfusion
 
+BEVFormer
+
+https://talktato.tistory.com/28
+
 Complex-YOLOv4
 
 https://github.com/AlexeyAB/Complex-YOLOv4-Pytorch
@@ -72,11 +76,14 @@ VoxelNet
 
 PointNet++
 
-Center-based 3D Object Detection and Tracking
+https://dh87.tistory.com/1?category=946743
+
+(Centerpoint) Center-based 3D Object Detection and Tracking
 
 https://arxiv.org/pdf/2006.11275.pdf
 
-https://dh87.tistory.com/1?category=946743
+https://github.com/tianweiy/CenterPoint
+
 
 [Survey]
 
