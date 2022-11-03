@@ -84,6 +84,8 @@ https://arxiv.org/pdf/2006.11275.pdf
 
 https://github.com/tianweiy/CenterPoint
 
+https://github.com/open-mmlab/OpenPCDet
+
 MV-FCOS3D++
 
 https://arxiv.org/pdf/2207.12716v1.pdf
