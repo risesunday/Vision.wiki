@@ -88,6 +88,8 @@ MV-FCOS3D++
 
 https://arxiv.org/pdf/2207.12716v1.pdf
 
+https://github.com/Tai-Wang/Depth-from-Motion
+
 [Survey]
 
 Deep learning for LiDAR-only and LiDAR-fusion 3D perception: a survey 
