@@ -13,3 +13,9 @@ BYOL
 Simsiam
 
 DINO
+
+https://github.com/facebookresearch/dino
+
+BEIT
+
+MAE
