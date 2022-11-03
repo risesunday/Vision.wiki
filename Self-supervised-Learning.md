@@ -16,6 +16,10 @@ DINO
 
 https://github.com/facebookresearch/dino
 
+ODIN 
+
+https://arxiv.org/abs/2203.08777
+
 BEIT
 
 MAE
