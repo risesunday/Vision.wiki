@@ -25,6 +25,8 @@ https://losskatsu.github.io/it-infra/docker03/#
 
 https://greeksharifa.github.io/references/2021/06/21/Docker/
 
+https://medium.com/dtevangelist/docker-%EA%B8%B0%EB%B3%B8-1-8-hello-docker-5165abd00a3d
+
 (Window) https://gzupark.dev/blog/A-guide-to-make-the-reproducible-environment-using-the-Docker-for-deep-learning-researcher/
 
 [Linux]
