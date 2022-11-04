@@ -104,6 +104,14 @@ PV-RCNN++: Point-Voxel Feature Set Abstraction With Local Vector Representation 
 
 https://arxiv.org/abs/2102.00463
 
+RSN
+
+https://arxiv.org/pdf/2106.13365.pdf
+
+SST: Single-stride Sparse Transformer
+
+https://github.com/tusen-ai/SST
+
 [Survey]
 
 Deep learning for LiDAR-only and LiDAR-fusion 3D perception: a survey 
