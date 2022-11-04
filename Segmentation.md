@@ -4,6 +4,8 @@ https://medium.com/@cyborg.team.nitr/miou-calculation-4875f918f4cb
 
 SegFormer
 
+https://arxiv.org/pdf/2105.15203.pdf
+
 https://github.com/NVlabs/SegFormer
 
 U-Net
