@@ -96,6 +96,10 @@ https://arxiv.org/pdf/2207.12716v1.pdf
 
 https://github.com/Tai-Wang/Depth-from-Motion
 
+RSN:Range Sparse Net for Efficient, Accurate LiDAR 3D Object Detection
+
+https://arxiv.org/pdf/2106.13365.pdf
+
 PV-RCNN++: Point-Voxel Feature Set Abstraction With Local Vector Representation for 3D Object Detectio
 
 https://arxiv.org/abs/2102.00463
