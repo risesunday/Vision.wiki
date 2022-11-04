@@ -8,6 +8,10 @@ BEVFormer
 
 https://talktato.tistory.com/28
 
+SWFormer (Waymo)
+
+https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136700422.pdf
+
 Complex-YOLOv4
 
 https://github.com/AlexeyAB/Complex-YOLOv4-Pytorch
@@ -78,7 +82,7 @@ PointNet++
 
 https://dh87.tistory.com/1?category=946743
 
-(Centerpoint) Center-based 3D Object Detection and Tracking
+Centerpoint: Center-based 3D Object Detection and Tracking
 
 https://arxiv.org/pdf/2006.11275.pdf
 
@@ -91,6 +95,10 @@ MV-FCOS3D++
 https://arxiv.org/pdf/2207.12716v1.pdf
 
 https://github.com/Tai-Wang/Depth-from-Motion
+
+PV-RCNN++: Point-Voxel Feature Set Abstraction With Local Vector Representation for 3D Object Detectio
+
+https://arxiv.org/abs/2102.00463
 
 [Survey]
 
