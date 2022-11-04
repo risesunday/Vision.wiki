@@ -25,5 +25,7 @@ https://losskatsu.github.io/it-infra/docker03/#
 
 https://greeksharifa.github.io/references/2021/06/21/Docker/
 
+(Window) https://gzupark.dev/blog/A-guide-to-make-the-reproducible-environment-using-the-Docker-for-deep-learning-researcher/
+
 [Linux]
 Killed 원인 확인 : dmesg - e
