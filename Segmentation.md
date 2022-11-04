@@ -8,6 +8,12 @@ https://arxiv.org/pdf/2105.15203.pdf
 
 https://github.com/NVlabs/SegFormer
 
+Seg-L
+
+Swin-L UperNet
+
+SETR-L MLA
+
 U-Net
 
 https://velog.io/@jarvis_geun/U-Net-%EC%8B%A4%EC%8A%B5
@@ -72,11 +78,6 @@ Panoptic Deeplab
 
 https://github.com/bowenc0221/panoptic-deeplab
 
-Seg-L
-
-Swin-L UperNet
-
-SETR-L MLA
 
 [Reference List] 
 
