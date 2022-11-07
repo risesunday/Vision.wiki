@@ -30,4 +30,7 @@ https://medium.com/dtevangelist/docker-%EA%B8%B0%EB%B3%B8-1-8-hello-docker-5165a
 (Window) https://gzupark.dev/blog/A-guide-to-make-the-reproducible-environment-using-the-Docker-for-deep-learning-researcher/
 
 [Linux]
+
+https://zetawiki.com/wiki/
+
 Killed 원인 확인 : dmesg - e
