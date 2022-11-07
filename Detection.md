@@ -4,6 +4,8 @@ https://wikidocs.net/163583 (관련 책)
 
 https://github.com/open-mmlab/mmdetection
 
+https://pytorch.org/vision/main/models.html
+
 https://github.com/rwightman/pytorch-image-models
 
 https://github.com/PaddlePaddle/PaddleDetection
