@@ -26,6 +26,8 @@ https://github.com/cjf8899/SSD_ResNet_Pytorch [SSD + ResNet101]
 
 https://github.com/lufficc/SSD [SSD + MobilNetV2/V3, EfficientNet-B3]
 
+https://pytorch.org/vision/main/_modules/torchvision/models/detection/ssdlite.html#SSDLite320_MobileNet_V3_Large_Weights [SSD +FPN + MobilNetV3]
+
 https://github.com/NVIDIA/DeepLearningExamples/tree/master/PyTorch/Detection/SSD
 
 https://github.com/uvipen/SSD-pytorch/
@@ -56,7 +58,6 @@ https://github.com/ShuangXieIrene/ssds.pytorch
 
 https://github.com/pytorch/vision/blob/main/torchvision/models/detection/rpn.py
 
-
 <Reference Code>
 
 Object Detection fine tuing 튜토리얼
@@ -71,7 +72,6 @@ https://github.com/AlexeyAB/darknet
 https://debuggercafe.com/semantic-segmentation-using-pytorch-deeplabv3-resnet50/
 
 https://github.com/uvipen/SSD-pytorch/
-
 
 Yolov3-Yolov4-image
 
