@@ -36,6 +36,10 @@ https://github.com/pytorch/vision
 
 https://github.com/pytorch/vision/blob/main/torchvision
 
+[Pytorch Hub]
+
+https://pytorch.kr/hub/
+
 [Pytorch - Pretrained 보기]
 
 https://deep-learning-study.tistory.com/476
