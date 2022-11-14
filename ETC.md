@@ -6,6 +6,10 @@ Fusing batch normalization and convolution in runtime
 
 https://nenadmarkus.com/p/fusing-batchnorm-and-conv/
 
+NLP 
+
+https://wikidocs.net/61375
+
 [컴파일러]
 
 https://ettrends.etri.re.kr/ettrends/189/0905189004/032-042_%EA%B9%80%EC%A7%84%EA%B7%9C.pdf
