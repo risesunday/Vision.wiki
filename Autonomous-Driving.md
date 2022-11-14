@@ -8,6 +8,12 @@ https://github.com/OpenPerceptionX/OpenLane
 
 YOLOPv2 https://arxiv.org/pdf/2208.11434.pdf
 
+Apollo
+
+https://github.com/ApolloAuto/apollo/tree/master/modules/perception
+
+https://scholar.google.com/citations?user=sRId4vsAAAAJ&hl=en
+
 Tesla AI Day 2021 - Transformer 포함 
 
 https://saneryee-studio.medium.com/deep-understanding-tesla-fsd-part-2-vector-space-2964bfc10b17
