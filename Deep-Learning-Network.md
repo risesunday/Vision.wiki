@@ -28,6 +28,18 @@ https://arxiv.org/pdf/1709.01507.pdf
 
 EfficientNet
 
+EfficientNetv2
+
+https://arxiv.org/abs/2104.00298
+
+https://pytorch.org/vision/main/models/efficientnetv2.html
+
+https://github.com/rwightman/pytorch-image-models
+
+https://github.com/lukemelas/EfficientNet-PyTorch
+
+https://github.com/hankyul2/EfficientNetV2-pytorch
+
 RegNet
 
 [[Transformer]]
