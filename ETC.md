@@ -48,3 +48,15 @@ https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=73053936&log
 https://comgenie.tistory.com/86
 
 Killed 원인 확인 : dmesg - e
+
+[Linux 커널]
+
+http://www.iamroot.org/xe/index.php?mid=HOME
+
+CMA 참고 - 장단점 (NXP)
+
+https://community.nxp.com/t5/i-MX-Processors-Knowledge-Base/How-to-get-rid-of-CMA/ta-p/1123287
+
+CMA 참고 - Guaranteed Contiguous Memory Allocator
+
+file:///home/sapeon/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C/3%EA%B8%B0_%EB%B0%95%EC%84%B1%EC%9E%AC_GCMA_FIN.pdf
