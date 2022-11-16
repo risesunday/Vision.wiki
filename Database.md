@@ -8,6 +8,8 @@ https://github.com/leaderj1001/MobileNetV3-Pytorch/blob/master/preprocess.py
 
 ImageNet
 
+https://academictorrents.com/browse.php?search=ImageNet
+
 ImageNet1K classification
 https://image-net.org/challenges/LSVRC/2012/index.php#
 
