@@ -79,6 +79,8 @@ https://kukuta.tistory.com/317
 
 nn.sequence vs ModuleList https://michigusa-nlp.tistory.com/26
 
+partial https://tempdev.tistory.com/36
+
 ================================================
 
 docker 
