@@ -64,7 +64,10 @@ https://tutorials.pytorch.kr/advanced/super_resolution_with_onnxruntime.html
 
 https://pytorch.org/docs/stable/onnx.html#avoiding-pitfalls
 
+ONNX simplifier https://github.com/daquexian/onnx-simplifier
+
 [Tips] 
+
 torchvision.models.__dict__[OO] 예시 <= Deeplabv3+ 코드 modeling에서 활용됨 
 
 https://www.programcreek.com/python/example/108012/torchvision.models.__dict__
@@ -80,6 +83,8 @@ https://kukuta.tistory.com/317
 nn.sequence vs ModuleList https://michigusa-nlp.tistory.com/26
 
 partial https://tempdev.tistory.com/36
+
+이미지 처리 비교 cv https://csm-kr.tistory.com/m/36
 
 ================================================
 
