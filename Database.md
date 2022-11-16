@@ -13,6 +13,8 @@ https://image-net.org/challenges/LSVRC/2012/index.php#
 
 https://github.com/williamFalcon/pytorch-imagenet-dataset
 
+Pytorch Example https://github.com/pytorch/examples/blob/main/imagenet/main.py
+
 KITTI
 
 3d object detection Lidar
