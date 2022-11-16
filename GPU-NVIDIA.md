@@ -1,0 +1,9 @@
+NVIDIA
+
+PyTorch Release 22.08
+
+https://docs.nvidia.com/deeplearning/frameworks/pytorch-release-notes/rel_22-08.html#rel_22-08
+
+NVIDIA Docker
+
+https://catalog.ngc.nvidia.com/orgs/nvidia/containers/pytorch
