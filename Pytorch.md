@@ -82,6 +82,8 @@ https://kukuta.tistory.com/317
 
 nn.sequence vs ModuleList https://michigusa-nlp.tistory.com/26
 
+torch.nn.Module.parameters() https://easy-going-programming.tistory.com/11
+
 partial https://tempdev.tistory.com/36
 
 이미지 처리 비교 cv https://csm-kr.tistory.com/m/36
