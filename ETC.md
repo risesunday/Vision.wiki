@@ -53,6 +53,8 @@ Killed 원인 확인 : dmesg - e
 
 http://www.iamroot.org/xe/index.php?mid=HOME
 
+DMA API https://hyeyoo.com/152
+
 CMA 참고 - 장단점 (NXP)
 
 https://community.nxp.com/t5/i-MX-Processors-Knowledge-Base/How-to-get-rid-of-CMA/ta-p/1123287
