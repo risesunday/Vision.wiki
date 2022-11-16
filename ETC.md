@@ -27,15 +27,24 @@ https://gzupark.dev/blog/A-guide-to-make-the-reproducible-environment-using-the-
 
 https://losskatsu.github.io/it-infra/docker03/#
 
-https://greeksharifa.github.io/references/2021/06/21/Docker/
+Pytorch 위한 Docker https://greeksharifa.github.io/references/2021/06/21/Docker/
 
 https://medium.com/dtevangelist/docker-%EA%B8%B0%EB%B3%B8-1-8-hello-docker-5165abd00a3d
 
 (Window) https://gzupark.dev/blog/A-guide-to-make-the-reproducible-environment-using-the-Docker-for-deep-learning-researcher/
 
-
 [Linux]
 
-https://zetawiki.com/wiki/
+원격 - vscode
+
+https://blog.dalso.org/article/vscode-linux%EC%84%9C%EB%B2%84%EC%97%90-%EC%9B%90%EA%B2%A9-%EC%A0%91%EC%86%8D%ED%95%B4%EC%84%9C-%EC%9E%91%EC%97%85%ED%95%98%EA%B8%B0
+
+원격 - 파일 전송 / 폴더 복사 (SCP)
+
+https://ospetabyte.tistory.com/246
+
+https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=73053936&logNo=220291638501
+
+https://comgenie.tistory.com/86
 
 Killed 원인 확인 : dmesg - e
