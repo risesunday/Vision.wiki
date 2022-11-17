@@ -31,6 +31,8 @@ https://www.joedog.org/articles-cheat-sheet/
 
 https://blackinkgj.github.io/shell-program/
 
+Direct Memory Access API https://hyeyoo.com/152
+
 Temporary
 
 https://life-with-coding.tistory.com/305
