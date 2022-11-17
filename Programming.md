@@ -22,6 +22,9 @@ https://cgold.readthedocs.io/en/latest/
 https://gist.github.com/dongbum/d1d49e38a20f9cf52ea39f9ce2702160
 
 https://www.tuwlab.com/27260
+[ 리눅스-Kernel ]
+
+Direct Memory Access API https://hyeyoo.com/152
 
 [ 리눅스-Shell ]
 
@@ -30,8 +33,6 @@ https://12bme.tistory.com/243?category=682900
 https://www.joedog.org/articles-cheat-sheet/
 
 https://blackinkgj.github.io/shell-program/
-
-Direct Memory Access API https://hyeyoo.com/152
 
 Temporary
 
