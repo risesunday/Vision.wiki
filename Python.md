@@ -2,6 +2,8 @@ Python 3 DoC
 
 https://docs.python.org/ko/3/library/
 
+https://docs.python.org/3.8/library/development.html
+
 점프 투 파이썬
 
 https://wikidocs.net/28
