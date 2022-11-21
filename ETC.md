@@ -49,6 +49,13 @@ https://comgenie.tistory.com/86
 
 Killed 원인 확인 : dmesg - e
 
+원격 GUI 
+
+https://kimyaesol.tistory.com/181
+
+X Window system
+https://medium.com/naver-cloud-platform/%EC%9D%B4%EB%A0%87%EA%B2%8C-%EC%82%AC%EC%9A%A9%ED%95%98%EC%84%B8%EC%9A%94-ubuntu-gui-server-x11-forwarding-%EC%84%A4%EC%A0%95-%EA%B0%80%EC%9D%B4%EB%93%9C-964cf837c0e0
+
 [Linux 커널]
 
 http://www.iamroot.org/xe/index.php?mid=HOME
