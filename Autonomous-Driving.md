@@ -6,6 +6,10 @@ HybridNets: End2End Perception Network https://github.com/datvuthanh/HybridNets
 
 https://github.com/OpenPerceptionX/OpenLane
 
+Depth Estimation
+
+https://github.com/weiyithu/SurroundDepth
+
 YOLOPv2 https://arxiv.org/pdf/2208.11434.pdf
 
 Apollo
