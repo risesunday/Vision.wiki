@@ -41,11 +41,7 @@ https://blog.dalso.org/article/vscode-linux%EC%84%9C%EB%B2%84%EC%97%90-%EC%9B%90
 
 원격 - 파일 전송 / 폴더 복사 (SCP)
 
-https://ospetabyte.tistory.com/246
-
-https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=73053936&logNo=220291638501
-
-https://comgenie.tistory.com/86
+https://dejavuqa.tistory.com/358
 
 Killed 원인 확인 : dmesg - e
 
@@ -70,6 +66,6 @@ CMA 참고 - Guaranteed Contiguous Memory Allocator
 
 file:///home/sapeon/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C/3%EA%B8%B0_%EB%B0%95%EC%84%B1%EC%9E%AC_GCMA_FIN.pdf
 
-[ananconda
+[ananconda]
 
- 설치 https://velog.io/@boom109/Anaconda-%EC%84%A4%EC%B9%98-on-Ubuntu-20.04-LTS#conda-auto-activation
+설치 https://velog.io/@boom109/Anaconda-%EC%84%A4%EC%B9%98-on-Ubuntu-20.04-LTS#conda-auto-activation
