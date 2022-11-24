@@ -68,7 +68,7 @@ ONNX simplifier https://github.com/daquexian/onnx-simplifier
 
 [Training] 
 
-https://pytorch.org/blog/quantization-in-practice/
+Practical Quantization in PyTorch https://pytorch.org/blog/quantization-in-practice/
 
 [Tips] 
 
