@@ -60,6 +60,8 @@ https://github.com/ShuangXieIrene/ssds.pytorch
 
 https://github.com/pytorch/vision/blob/main/torchvision/models/detection/rpn.py
 
+BackboneFPN https://github.com/pytorch/vision/blob/main/torchvision/models/detection/backbone_utils.py
+
 <Reference Code>
 
 Object Detection fine tuing 튜토리얼
