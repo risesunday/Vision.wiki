@@ -31,3 +31,7 @@ https://jimmy-ai.tistory.com/75
 
 PIL, cv2, pytorch 이미지 처리 라이브러리 https://csm-kr.tistory.com/m/36
 
+python model config - argparse, ymal
+
+https://csm-kr.tistory.com/m/19
+
