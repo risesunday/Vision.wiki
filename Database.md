@@ -29,11 +29,11 @@ bdd100k 공식 사이트 : https://www.bdd100k.com/
 
 https://github.com/SysCV/bdd100k-models
 
-[1.2 nuScenes]
+[nuScenes]
 
 nuScenes 공식 사이트 : https://www.nuscenes.org/
 
-[1.3 Waymo 오픈 데이터셋]
+[Waymo 오픈 데이터셋]
 
 공식 사이트 : https://waymo.com/open
 
