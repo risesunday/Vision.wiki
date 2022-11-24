@@ -20,7 +20,11 @@ MobileNetv3
 
 https://arxiv.org/pdf/1905.02244.pdf
 
+https://dejavuqa.tistory.com/358
+
 https://housekdk.gitbook.io/ml/ml/deployment/mobilenet
+
+https://github.com/leaderj1001/MobileNetV3-Pytorch/
 
 Squeeze-and-Excitation Networks
 
