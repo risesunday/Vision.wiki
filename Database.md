@@ -6,7 +6,7 @@ https://pytorch.org/vision/0.8/datasets.html#detection
 
 https://github.com/leaderj1001/MobileNetV3-Pytorch/blob/master/preprocess.py
 
-ImageNet
+[ImageNet]
 
 https://academictorrents.com/browse.php?search=ImageNet
 
@@ -17,7 +17,29 @@ https://github.com/williamFalcon/pytorch-imagenet-dataset
 
 Pytorch Example https://github.com/pytorch/examples/blob/main/imagenet/main.py
 
-KITTI
+[KITTI]
 
 3d object detection Lidar
+
+[BDD100K] Autonomous Driving Dataset
+
+bdd100k 공식 사이트 : https://www.bdd100k.com/
+
+깃허브 주소 : https://github.com/bdd100k/bdd100k
+
+https://github.com/SysCV/bdd100k-models
+
+[1.2 nuScenes]
+
+nuScenes 공식 사이트 : https://www.nuscenes.org/
+
+[1.3 Waymo 오픈 데이터셋]
+
+공식 사이트 : https://waymo.com/open
+
+github 주소 : https://github.com/waymo-research/waymo-open-dataset
+
+기타.
+https://hnsuk.tistory.com/24
+https://hnsuk.tistory.com/25?category=958494
 
