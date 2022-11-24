@@ -29,3 +29,5 @@ https://subinium.github.io/pytorch-Tensor-Variable/
 
 https://jimmy-ai.tistory.com/75
 
+PIL, cv2, pytorch 이미지 처리 라이브러리 https://csm-kr.tistory.com/m/36
+
