@@ -117,6 +117,10 @@ SST: Single-stride Sparse Transformer
 
 https://github.com/tusen-ai/SST
 
+OpenPCDet (KITTI 3D OD, Waymo Open Data + PointPillar, SECOND...)
+
+https://github.com/open-mmlab/OpenPCDet
+
 [Survey]
 
 Deep learning for LiDAR-only and LiDAR-fusion 3D perception: a survey 
