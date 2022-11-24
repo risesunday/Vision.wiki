@@ -66,6 +66,10 @@ https://pytorch.org/docs/stable/onnx.html#avoiding-pitfalls
 
 ONNX simplifier https://github.com/daquexian/onnx-simplifier
 
+[Training] 
+
+https://pytorch.org/blog/quantization-in-practice/
+
 [Tips] 
 
 torchvision.models.__dict__[OO] 예시 <= Deeplabv3+ 코드 modeling에서 활용됨 
