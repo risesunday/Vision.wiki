@@ -7,3 +7,7 @@ https://docs.nvidia.com/deeplearning/frameworks/pytorch-release-notes/rel_22-08.
 NVIDIA Docker
 
 https://catalog.ngc.nvidia.com/orgs/nvidia/containers/pytorch
+
+GEMM
+
+https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html
