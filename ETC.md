@@ -38,6 +38,9 @@ https://www.popit.kr/%EA%B0%9C%EB%B0%9C%EC%9E%90%EA%B0%80-%EC%B2%98%EC%9D%8C-doc
 
 [Linux]
 
+원격 - ssh
+
+
 원격 - vscode
 
 https://blog.dalso.org/article/vscode-linux%EC%84%9C%EB%B2%84%EC%97%90-%EC%9B%90%EA%B2%A9-%EC%A0%91%EC%86%8D%ED%95%B4%EC%84%9C-%EC%9E%91%EC%97%85%ED%95%98%EA%B8%B0
