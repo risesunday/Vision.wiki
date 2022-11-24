@@ -6,7 +6,6 @@ https://pytorch.org/vision/0.8/datasets.html#detection
 
 https://github.com/leaderj1001/MobileNetV3-Pytorch/blob/master/preprocess.py
 
-
 [ImageNet]
 
 https://academictorrents.com/browse.php?search=ImageNet
@@ -21,6 +20,8 @@ Pytorch Example https://github.com/pytorch/examples/blob/main/imagenet/main.py
 [KITTI]
 
 3d object detection Lidar
+
+Visualization https://github.com/kuixu/kitti_object_vis
 
 [BDD100K] Autonomous Driving Dataset
 
@@ -42,5 +43,6 @@ github 주소 : https://github.com/waymo-research/waymo-open-dataset
 
 기타.
 https://hnsuk.tistory.com/24
+
 https://hnsuk.tistory.com/25?category=958494
 
