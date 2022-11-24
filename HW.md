@@ -15,10 +15,16 @@ https://justmajor.tistory.com/6
 
 https://courses.engr.illinois.edu/cs433/fa2018/slides/Deep_Learning_Accelerators.pdf
 
-Systolic Array Optimization
+NPU Optimization
 
 Sparse-TPU: Adapting Systolic Arrays for Sparse Matrices ('20)
 https://tnm.engin.umich.edu/wp-content/uploads/sites/353/2020/08/2020.6.sparse-tpu_ics2020.pdf
+
+S3NAS: Fast NPU-aware Neural Architecture Search Methodolog
+https://arxiv.org/pdf/2009.02009.pdf
+
+Tiled Squeeze-and-Excite: Channel Attention With Local Spatial Context
+https://arxiv.org/abs/2107.02145
 
 PointACC
 
