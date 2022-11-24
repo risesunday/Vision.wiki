@@ -1,5 +1,7 @@
 Detection
 
+RealTime DT (coco) https://paperswithcode.com/sota/real-time-object-detection-on-coco
+
 https://wikidocs.net/163583 (관련 책)
 
 https://github.com/open-mmlab/mmdetection
