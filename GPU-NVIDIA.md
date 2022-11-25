@@ -11,3 +11,9 @@ https://catalog.ngc.nvidia.com/orgs/nvidia/containers/pytorch
 GEMM
 
 https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html
+
+Multi-GPU  Distributed package
+
+https://csm-kr.tistory.com/m/47
+
+https://huggingface.co/docs/transformers/perf_train_gpu_many
