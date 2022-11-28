@@ -4,6 +4,10 @@ https://docs.python.org/ko/3/library/
 
 https://docs.python.org/3.8/library/development.html
 
+Python Snippets - 파이썬 조각 코드 모음집
+
+https://wikidocs.net/book/536
+
 점프 투 파이썬
 
 https://wikidocs.net/28
