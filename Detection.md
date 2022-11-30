@@ -171,3 +171,8 @@ https://openaccess.thecvf.com/content/ICCV2021W/3DODI/papers/Wang_FCOS3D_Fully_C
 
 https://github.com/open-mmlab/mmdetection3d/blob/master/configs/fcos3d/README.md
 
+[DERT3D]
+
+https://arxiv.org/pdf/2110.06922.pdf
+
+https://github.com/WangYueFt/detr3d
