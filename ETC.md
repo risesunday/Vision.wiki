@@ -31,6 +31,10 @@ Pytorch 위한 Docker https://greeksharifa.github.io/references/2021/06/21/Docke
 
 https://medium.com/dtevangelist/docker-%EA%B8%B0%EB%B3%B8-1-8-hello-docker-5165abd00a3d
 
+Docker Image 만들기 https://somjang.tistory.com/entry/Docker-docker-commit-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95
+
+Docker Image 파일로 공유 https://tjddnjs.tistory.com/102
+
 (Window) https://gzupark.dev/blog/A-guide-to-make-the-reproducible-environment-using-the-Docker-for-deep-learning-researcher/
 
 개발자가-처음-docker-접할때-오는-멘붕-몇가지 
