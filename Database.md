@@ -41,6 +41,8 @@ nuScenes 공식 사이트 : https://www.nuscenes.org/
 
 github 주소 : https://github.com/waymo-research/waymo-open-dataset
 
+https://www.wenyanet.com/opensource/ko/6118fbeea5bd8a73ac0b8715.html
+
 기타.
 https://hnsuk.tistory.com/24
 
