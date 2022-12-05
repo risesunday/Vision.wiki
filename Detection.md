@@ -176,3 +176,9 @@ https://github.com/open-mmlab/mmdetection3d/blob/master/configs/fcos3d/README.md
 https://arxiv.org/pdf/2110.06922.pdf
 
 https://github.com/WangYueFt/detr3d
+
+[BEVFormer] - Camera Only 3D OD + Multiple Camera - Spationtemporal Transformer encorder
+
+https://talktato.tistory.com/28
+
+https://github.com/fundamentalvision/BEVFormer
