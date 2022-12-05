@@ -83,6 +83,10 @@ SECOND
 
 VoxelNet
 
+https://frogbam07.tistory.com/30
+
+https://blog.testworks.co.kr/3d-ai-data-point-cloud/
+
 PointNet++
 
 https://dh87.tistory.com/1?category=946743
@@ -144,6 +148,7 @@ https://hnsuk.tistory.com/26
 Point Cloud 처리
 
 https://gaussian37.github.io/autodrive-lidar-intro/
+
 
 3D Cloud Visualization - Open3D, mayavi
 
