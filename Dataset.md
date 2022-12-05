@@ -23,6 +23,8 @@ Pytorch Example https://github.com/pytorch/examples/blob/main/imagenet/main.py
 
 Visualization https://github.com/kuixu/kitti_object_vis
 
+https://mmdetection3d.readthedocs.io/en/latest/datasets/kitti_det.html
+
 [BDD100K] Autonomous Driving Dataset
 
 bdd100k 공식 사이트 : https://www.bdd100k.com/
@@ -35,9 +37,13 @@ https://github.com/SysCV/bdd100k-models
 
 nuScenes 공식 사이트 : https://www.nuscenes.org/
 
+https://github.com/nutonomy/nuscenes-devkit/blob/master/docs/instructions_nuscenes.md
+
 [Waymo 오픈 데이터셋]
 
 공식 사이트 : https://waymo.com/open
+
+https://waymo.com/open/challenges/2021/real-time-3d-prediction/
 
 github 주소 : https://github.com/waymo-research/waymo-open-dataset
 
