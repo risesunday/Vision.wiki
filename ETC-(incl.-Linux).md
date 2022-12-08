@@ -75,6 +75,11 @@ https://community.nxp.com/t5/i-MX-Processors-Knowledge-Base/How-to-get-rid-of-CM
 CMA 참고 - Guaranteed Contiguous Memory Allocator
 
 file:///home/sapeon/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C/3%EA%B8%B0_%EB%B0%95%EC%84%B1%EC%9E%AC_GCMA_FIN.pdf
+
+[Yocto]
+
+https://jayleekr.github.io/posts/YoctoBasics-1/
+
 [GIT]
 
 https://backlog.com/git-tutorial/kr/stepup/stepup1_1.html
