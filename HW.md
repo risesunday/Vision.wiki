@@ -29,3 +29,21 @@ https://arxiv.org/abs/2107.02145
 PointACC
 
 https://pointacc.mit.edu/
+
+[HW - Dev kit]
+
+NXP i.MX8
+
+https://www.nxp.com/products/processors-and-microcontrollers/arm-processors/i-mx-applications-processors/i-mx-8-applications-processors:IMX8-SERIES
+
+NVIDIA Jetson
+
+https://www.nvidia.com/ko-kr/autonomous-machines/embedded-systems/jetson-orin/
+
+Coral (Edge TPU)
+
+https://coral.ai/docs/dev-board/datasheet/
+
+Qualcomm –RB5/RB6
+
+https://www.thundercomm.com/product/qualcomm-robotics-rb5-development-kit/
