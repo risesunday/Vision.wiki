@@ -182,3 +182,7 @@ https://github.com/WangYueFt/detr3d
 https://talktato.tistory.com/28
 
 https://github.com/fundamentalvision/BEVFormer
+
+MMDetection
+
+https://greeksharifa.github.io/references/2021/09/05/MMDetection02/
