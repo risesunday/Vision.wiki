@@ -74,6 +74,8 @@ ONNX simplifier https://github.com/daquexian/onnx-simplifier
 
 Practical Quantization in PyTorch https://pytorch.org/blog/quantization-in-practice/
 
+https://velog.io/@woojinn8/LightWeight-Deep-Learning-2.-Quantization
+
 [Tips] 
 
 torchvision.models.__dict__[OO] 예시 <= Deeplabv3+ 코드 modeling에서 활용됨 
