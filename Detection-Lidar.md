@@ -89,6 +89,8 @@ https://frogbam07.tistory.com/30
 
 https://blog.testworks.co.kr/3d-ai-data-point-cloud/
 
+https://github.com/ModelBunker/VoxelNet-PyTorch/blob/master/voxelnet.py
+
 PointNet++
 
 https://dh87.tistory.com/1?category=946743
