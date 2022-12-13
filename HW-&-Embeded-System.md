@@ -1,7 +1,30 @@
+[ Linux ] 
 
 Kernel/Memory Management - Process Address Space
 
 https://hyeyoo.com/175
+
+RPM Package
+
+https://dololak.tistory.com/312
+
+DKMS(Dynamic Kernel Module Support) 
+
+http://no1linux.org/hottips/28247
+
+MMIO Memory Map I/O
+
+http://jidum.com/jidums/view.do?jidumId=467
+
+MMAP Memory Map File
+
+https://coder-in-war.tistory.com/entry/Linux-Kernel-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%A7%B5-%ED%8C%8C%EC%9D%BCmmap
+
+PCI BAR
+
+https://melonicedlatte.com/computerarchitecture/2020/01/22/140000.html
+
+[ HW & Architecture ] 
 
 NVIDIA
 
