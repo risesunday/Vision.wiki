@@ -4,6 +4,12 @@ Linux Device Drivers, Third Edition
 
 https://lwn.net/Kernel/LDD3/
 
+Linux Kernel
+
+https://hyeyoo.com/83
+
+https://coder-in-war.tistory.com/entry/Embedded-07-Linux-Kernel-%EB%A6%AC%EB%88%85%EC%8A%A4%EC%BB%A4%EB%84%90%EA%B3%BC-%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C
+
 1. How To Write Linux PCI Drivers
 
 https://docs.kernel.org/PCI/pci.html
