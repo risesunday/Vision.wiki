@@ -18,11 +18,17 @@ https://docs.kernel.org/PCI/pci.html
 
 https://www.oreilly.com/library/view/linux-device-drivers/0596005903/ch12.html
 
+https://olegkutkov.me/2021/01/07/writing-a-pci-device-driver-for-linux/
+
+FPGA PCIe https://docs.xilinx.com/r/en-US/pg213-pcie4-ultrascale-plus/Requester-Completion-Interface?tocId=qlU8e0QQqEbAC8BpVjKWwA
+
 Kernel/Memory Management - Process Address Space
 
 https://hyeyoo.com/175
 
-FPGA PCIe https://docs.xilinx.com/r/en-US/pg213-pcie4-ultrascale-plus/Requester-Completion-Interface?tocId=qlU8e0QQqEbAC8BpVjKWwA
+AXI DMA in Scatter Gather Mode
+
+https://medium.com/@kavinduvsomadasa/axi-dma-in-scatter-gather-mode-e8c088e334e6
 
 RPM Package
 
