@@ -6,17 +6,23 @@ https://lwn.net/Kernel/LDD3/
 
 Linux Kernel
 
+https://docs.kernel.org/
+
 https://hyeyoo.com/83
 
 https://coder-in-war.tistory.com/entry/Embedded-07-Linux-Kernel-%EB%A6%AC%EB%88%85%EC%8A%A4%EC%BB%A4%EB%84%90%EA%B3%BC-%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C
 
-1. How To Write Linux PCI Drivers
+Linux PCI Driver
 
 https://docs.kernel.org/PCI/pci.html
+
+https://www.oreilly.com/library/view/linux-device-drivers/0596005903/ch12.html
 
 Kernel/Memory Management - Process Address Space
 
 https://hyeyoo.com/175
+
+FPGA PCIe https://docs.xilinx.com/r/en-US/pg213-pcie4-ultrascale-plus/Requester-Completion-Interface?tocId=qlU8e0QQqEbAC8BpVjKWwA
 
 RPM Package
 
