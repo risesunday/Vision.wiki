@@ -68,7 +68,13 @@ https://tutorials.pytorch.kr/advanced/super_resolution_with_onnxruntime.html
 
 https://pytorch.org/docs/stable/onnx.html#avoiding-pitfalls
 
-ONNX simplifier https://github.com/daquexian/onnx-simplifier
+onnx quantization https://fs-eire.github.io/onnxruntime/docs/performance/quantization.html
+
+onnx-simplifier ONNX simplifier https://github.com/daquexian/onnx-simplifier
+
+onnx-simplifier https://velog.io/@eric9687/Onnx-simplifier-feat.-Netron
+
+torch.fx https://pytorch.org/docs/stable/fx.html
 
 [Training] 
 
