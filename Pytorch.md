@@ -76,6 +76,10 @@ onnx-simplifier https://velog.io/@eric9687/Onnx-simplifier-feat.-Netron
 
 torch.fx https://pytorch.org/docs/stable/fx.html
 
+Onnx2pytorch https://velog.io/@eric9687/onnx2torch%EC%99%80-onnx-modifier
+
+Onnx2pytorch https://github.com/ENOT-AutoDL/onnx2torch
+
 [Training] 
 
 Practical Quantization in PyTorch https://pytorch.org/blog/quantization-in-practice/
@@ -103,6 +107,8 @@ torch.nn.Module.parameters() https://easy-going-programming.tistory.com/11
 partial https://tempdev.tistory.com/36
 
 이미지 처리 비교 cv https://csm-kr.tistory.com/m/36
+
+
 
 ================================================
 
