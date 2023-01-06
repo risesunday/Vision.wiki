@@ -76,6 +76,8 @@ CMA 참고 - Guaranteed Contiguous Memory Allocator
 
 file:///home/sapeon/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C/3%EA%B8%B0_%EB%B0%95%EC%84%B1%EC%9E%AC_GCMA_FIN.pdf
 
+PCI https://wiki.kldp.org/Translations/html/The_Linux_Kernel-KLDP/tlk6.html
+
 [Yocto]
 
 https://jayleekr.github.io/posts/YoctoBasics-1/
