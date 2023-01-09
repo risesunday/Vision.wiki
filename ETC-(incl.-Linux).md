@@ -86,6 +86,8 @@ https://jayleekr.github.io/posts/YoctoBasics-1/
 
 https://backlog.com/git-tutorial/kr/stepup/stepup1_1.html
 
+https://sidepower.tistory.com/383
+
 [ananconda]
 
 설치 https://velog.io/@boom109/Anaconda-%EC%84%A4%EC%B9%98-on-Ubuntu-20.04-LTS#conda-auto-activation
