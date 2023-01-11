@@ -91,3 +91,6 @@ https://sidepower.tistory.com/383
 [ananconda]
 
 설치 https://velog.io/@boom109/Anaconda-%EC%84%A4%EC%B9%98-on-Ubuntu-20.04-LTS#conda-auto-activation
+
+conda env 저장 
+https://jh-bk.tistory.com/35
