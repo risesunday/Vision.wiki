@@ -2,6 +2,26 @@
 
 https://github.com/MaybeShewill-CV/lanenet-lane-detection
 
+YOLOPv2 https://arxiv.org/pdf/2208.11434v1.pdf
+
+HybridNets https://arxiv.org/abs/2203.09035
+
+https://arxiv.org/abs/2203.10350
+
+https://arxiv.org/pdf/2008.13719.pdf
+
+https://arxiv.org/abs/2105.05003
+
+https://arxiv.org/pdf/2010.12035.pdf
+
+https://arxiv.org/pdf/2005.08630.pdf
+
+https://arxiv.org/pdf/1811.10203.pdf
+
+https://arxiv.org/abs/1807.01726
+
+https://github.com/OpenPerceptionX/OpenLane
+
 [Network Architeture]
 
 HybridNets: End2End Perception Network https://github.com/datvuthanh/HybridNets
