@@ -2,8 +2,6 @@
 
 https://github.com/MaybeShewill-CV/lanenet-lane-detection
 
-https://github.com/kaist-avelab/K-Lane
-
 YOLOPv2 https://arxiv.org/pdf/2208.11434v1.pdf
 
 HybridNets https://arxiv.org/abs/2203.09035
@@ -23,6 +21,8 @@ https://arxiv.org/pdf/1811.10203.pdf
 https://arxiv.org/abs/1807.01726
 
 https://github.com/OpenPerceptionX/OpenLane
+
+(lidar) https://github.com/kaist-avelab/K-Lane
 
 [Network Architeture]
 
