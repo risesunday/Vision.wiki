@@ -15,3 +15,7 @@ https://proceedings.neurips.cc/paper/2019/file/5737034557ef5b8c02c0e46513b98f90-
 RangeNet++ https://www.ipb.uni-bonn.de/wp-content/papercite-data/pdf/milioto2019iros.pdf
 
 PolarNet
+
+[Data Set] 
+
+https://www.nuscenes.org/lidar-segmentation?externalData=all&mapData=all&modalities=Any
