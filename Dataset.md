@@ -39,6 +39,10 @@ nuScenes 공식 사이트 : https://www.nuscenes.org/
 
 https://github.com/nutonomy/nuscenes-devkit/blob/master/docs/instructions_nuscenes.md
 
+Tutorial https://github.com/nutonomy/nuscenes-devkit/tree/master/python-sdk/tutorials
+
+nuimage, lidarseg_panoptic, lidarseg_panoptic, prediction
+
 [Waymo 오픈 데이터셋]
 
 공식 사이트 : https://waymo.com/open
