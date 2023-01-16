@@ -6,6 +6,8 @@ Cylinder3D++ https://arxiv.org/pdf/2011.10033.pdf
 
 SVPCNN++ https://arxiv.org/pdf/2007.16100.pdf
 
+GndNet https://hal.inria.fr/hal-02927350/document
+
 Salsanext https://arxiv.org/abs/2003.03653
 
 SPVNAS https://arxiv.org/pdf/2007.16100.pdf
