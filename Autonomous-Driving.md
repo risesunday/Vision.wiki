@@ -24,6 +24,8 @@ https://github.com/OpenPerceptionX/OpenLane
 
 (lidar) https://github.com/kaist-avelab/K-Lane
 
+https://github.com/amusi/awesome-lane-detection
+
 [Network Architeture]
 
 HybridNets: End2End Perception Network https://github.com/datvuthanh/HybridNets
