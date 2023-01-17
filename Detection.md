@@ -186,3 +186,7 @@ https://github.com/fundamentalvision/BEVFormer
 MMDetection
 
 https://greeksharifa.github.io/references/2021/09/05/MMDetection02/
+
+Summary Lecture 
+
+https://velog.io/@hanlyang0522/01%EA%B0%95-Object-Detection-Overview
