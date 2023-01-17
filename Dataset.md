@@ -55,8 +55,19 @@ NUPLAN https://github.com/motional/nuplan-devkit
 
 https://www.wenyanet.com/opensource/ko/6118fbeea5bd8a73ac0b8715.html
 
-기타.
 https://hnsuk.tistory.com/24
+
+[Lane 데이터 셋]
+
+https://doc.bdd100k.com/download.html
+
+https://github.com/TuSimple/tusimple-benchmark
+
+https://paperswithcode.com/sota/lane-detection-on-tusimple
+
+https://github.com/SoulmateB/CurveLanes
+
+기타.
 
 https://hnsuk.tistory.com/25?category=958494
 
