@@ -159,6 +159,10 @@ https://blog.mindkosh.com/benchmarking-scaledyolov4-on-citypersons-dataset/
 https://arxiv.org/pdf/2207.02696.pdf
 https://github.com/WongKinYiu/yolov7
 
+[YOLO v8]
+
+https://www.kaggle.com/code/ultralytics/yolov8/notebook
+
 [CenterNetV2]
 
 https://paperswithcode.com/paper/probabilistic-two-stage-detection
