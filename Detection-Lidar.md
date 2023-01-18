@@ -103,6 +103,8 @@ https://github.com/tianweiy/CenterPoint
 
 https://github.com/open-mmlab/OpenPCDet
 
+https://github.com/poodarchu/det3d
+
 MV-FCOS3D++
 
 https://arxiv.org/pdf/2207.12716v1.pdf
