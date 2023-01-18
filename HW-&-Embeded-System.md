@@ -62,6 +62,8 @@ https://en.wikichip.org/wiki/nvidia/tegra/xavier
 
 https://en.wikichip.org/wiki/nvidia/microarchitectures/nvdla
 
+NVDLA Primer - NVDLA http://nvdla.org/primer.html
+
 Amp - automatic mixed precision
 
 https://cvml.tistory.com/8
