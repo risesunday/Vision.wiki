@@ -64,6 +64,8 @@ https://en.wikichip.org/wiki/nvidia/microarchitectures/nvdla
 
 NVDLA Primer - NVDLA http://nvdla.org/primer.html
 
+cuDNN https://docs.nvidia.com/deeplearning/cudnn/developer-guide/index.html
+
 Amp - automatic mixed precision
 
 https://cvml.tistory.com/8
