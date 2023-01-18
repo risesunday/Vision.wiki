@@ -54,6 +54,14 @@ https://melonicedlatte.com/computerarchitecture/2020/01/22/140000.html
 
 NVIDIA
 
+Xavier - GPU(CUDA - i8), DLA (i18/8/F16), PVA (VLIW), MM Accelerator (Stereo, Optical flow)
+
+https://goodtogreate.tistory.com/entry/NVDLA-NVIDIA-Deep-Learning-Accelerator-DLA-%EA%B0%9C%EB%A1%A0
+
+https://en.wikichip.org/wiki/nvidia/tegra/xavier
+
+https://en.wikichip.org/wiki/nvidia/microarchitectures/nvdla
+
 Amp - automatic mixed precision
 
 https://cvml.tistory.com/8
@@ -94,7 +102,7 @@ NXP i.MX8
 
 https://www.nxp.com/products/processors-and-microcontrollers/arm-processors/i-mx-applications-processors/i-mx-8-applications-processors:IMX8-SERIES
 
-NVIDIA Jetson
+NVIDIA Jetson Orin
 
 https://www.nvidia.com/ko-kr/autonomous-machines/embedded-systems/jetson-orin/
 
