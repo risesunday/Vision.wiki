@@ -74,6 +74,8 @@ onnx-simplifier ONNX simplifier https://github.com/daquexian/onnx-simplifier
 
 onnx-simplifier https://velog.io/@eric9687/Onnx-simplifier-feat.-Netron
 
+clip onnx https://github.com/Lednik7/CLIP-ONNX
+
 torch.fx https://pytorch.org/docs/stable/fx.html
 
 Onnx2pytorch https://velog.io/@eric9687/onnx2torch%EC%99%80-onnx-modifier
