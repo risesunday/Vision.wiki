@@ -34,6 +34,8 @@ https://justkode.kr/deep-learning/pytorch-save (저장/불러오기)
 
 BatchNorm https://wegonnamakeit.tistory.com/47
 
+Torchscript Jit https://happy-jihye.github.io/dl/torch-2/
+
 [TorchVision]
 
 https://github.com/pytorch/vision
