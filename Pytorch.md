@@ -32,6 +32,8 @@ https://076923.github.io/posts/Python-pytorch-10/
 
 https://justkode.kr/deep-learning/pytorch-save (저장/불러오기)
 
+BatchNorm https://wegonnamakeit.tistory.com/47
+
 [TorchVision]
 
 https://github.com/pytorch/vision
