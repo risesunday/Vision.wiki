@@ -2,6 +2,8 @@ Python
 
 https://docs.python.org/3/library
 
+https://dojang.io/mod/page/view.php?id=2476
+
 BF16
 https://mdpi-res.com/d_attachment/electronics/electronics-10-00467/article_deploy/electronics-10-00467.pdf
 
