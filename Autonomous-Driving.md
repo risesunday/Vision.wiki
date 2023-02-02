@@ -1,5 +1,7 @@
 [Lane Detection]
 
+https://towardsdatascience.com/monocular-3d-lane-line-detection-in-autonomous-driving-4d7cdfabf3b6
+
 https://github.com/MaybeShewill-CV/lanenet-lane-detection
 
 YOLOPv2 https://arxiv.org/pdf/2208.11434v1.pdf
