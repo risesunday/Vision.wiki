@@ -167,6 +167,12 @@ https://www.kaggle.com/code/ultralytics/yolov8/notebook
 
 https://paperswithcode.com/paper/probabilistic-two-stage-detection
 
+[FOS]
+
+https://arxiv.org/abs/1904.01355
+
+FAD https://arxiv.org/pdf/2007.12075.pdf
+
 [[ 3D Detection ]]
 
 [FCOS3D]
