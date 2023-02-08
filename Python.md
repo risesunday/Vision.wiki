@@ -41,3 +41,6 @@ https://csm-kr.tistory.com/m/19
 
 ymal https://velog.io/@leaps/Pytorch-1.-Config-module-%EB%A7%8C%EB%93%A4%EA%B8%B0
 
+conda vs pip install
+
+https://yscho03.tistory.com/48
