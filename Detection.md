@@ -140,7 +140,7 @@ https://github.com/ultralytics/yolov5
 
 https://docs.ultralytics.com/tutorials/train-custom-datasets/
 
-[YOLO X]
+[YOLO X] - Anchor free
 
 https://github.com/Megvii-BaseDetection/YOLOX
 
@@ -162,6 +162,10 @@ https://github.com/WongKinYiu/yolov7
 [YOLO v8]
 
 https://www.kaggle.com/code/ultralytics/yolov8/notebook
+
+[[ Anchor Free ]]
+
+https://blog.si-analytics.ai/72
 
 [CenterNetV2]
 
