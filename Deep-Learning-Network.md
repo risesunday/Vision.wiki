@@ -80,6 +80,10 @@ https://arxiv.org/pdf/2112.06375v1.pdf
 
 https://github.com/tusimple/sst
 
+[deformable conv v2]
+
+https://github.com/4uiiurz1/pytorch-deform-conv-v2/blob/master/deform_conv_v2.py
+
 Survey
 
 https://arxiv.org/pdf/2101.01169.pdf
