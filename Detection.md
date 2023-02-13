@@ -140,6 +140,8 @@ https://github.com/ultralytics/yolov5
 
 https://docs.ultralytics.com/tutorials/train-custom-datasets/
 
+https://ropiens.tistory.com/44
+
 [YOLO X] - Anchor free
 
 https://github.com/Megvii-BaseDetection/YOLOX
