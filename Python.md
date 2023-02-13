@@ -20,6 +20,8 @@ https://wikidocs.net/73785
 
 https://nadocoding.tistory.com/?page=2
 
+repeat vs tile (good) https://supermemi.tistory.com/156
+
 파이썬 튜토리얼
 
 https://zetawiki.com/wiki/%ED%8C%8C%EC%9D%B4%EC%8D%AC_%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC
