@@ -173,15 +173,15 @@ https://blog.si-analytics.ai/72
 
 https://paperswithcode.com/paper/probabilistic-two-stage-detection
 
-[FOS]
+[FCOS]
 
 https://arxiv.org/abs/1904.01355
-
-FAD https://arxiv.org/pdf/2007.12075.pdf
 
 https://github.com/tianzhi0549/FCOS
 
 https://gaussian37.github.io/vision-detection-fcos/
+
+FAD https://arxiv.org/pdf/2007.12075.pdf
 
 [MMDetection]
 
