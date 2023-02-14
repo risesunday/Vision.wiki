@@ -1,4 +1,4 @@
-Pytorch
+Pytorch (inc. CUDA)
 
 https://runebook.dev/ko/docs/pytorch/
 
