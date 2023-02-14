@@ -51,6 +51,8 @@ https://waymo.com/open/challenges/2021/real-time-3d-prediction/
 
 github 주소 : https://github.com/waymo-research/waymo-open-dataset
 
+https://github.com/waymo-research/waymo-open-dataset/blob/master/tutorial/tutorial_camera_only.ipynb
+
 NUPLAN https://github.com/motional/nuplan-devkit
 
 https://www.wenyanet.com/opensource/ko/6118fbeea5bd8a73ac0b8715.html
