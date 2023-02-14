@@ -12,7 +12,7 @@ https://github.com/rwightman/pytorch-image-models
 
 https://github.com/PaddlePaddle/PaddleDetection
 
-EfficientDet
+[EfficientDet]
 
 https://github.com/rwightman/efficientdet-pytorch/blob/master/effdet/efficientdet.py
 
@@ -186,6 +186,15 @@ FAD https://arxiv.org/pdf/2007.12075.pdf
 https://openaccess.thecvf.com/content/ICCV2021W/3DODI/papers/Wang_FCOS3D_Fully_Convolutional_One-Stage_Monocular_3D_Object_Detection_ICCVW_2021_paper.pdf
 
 https://github.com/open-mmlab/mmdetection3d/blob/master/configs/fcos3d/README.md
+
+https://oceanpang.github.io/pubs/2021.FCOS3D/FCOS3D.pdf
+
+[FCOS3D++]=[PGD]
+
+
+[MV-FOS3D++]
+
+https://github.com/Tai-Wang/Depth-from-Motion
 
 [DERT3D]
 
