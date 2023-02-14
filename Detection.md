@@ -179,6 +179,12 @@ https://arxiv.org/abs/1904.01355
 
 FAD https://arxiv.org/pdf/2007.12075.pdf
 
+MMDetection
+
+https://greeksharifa.github.io/references/2021/09/05/MMDetection02/
+
+==========================================================
+
 [[ 3D Detection ]]
 
 [FCOS3D]
@@ -202,6 +208,8 @@ https://arxiv.org/pdf/2110.06922.pdf
 
 https://github.com/WangYueFt/detr3d
 
+https://proceedings.mlr.press/v164/wang22b.html
+
 [BEVFormer] - Camera Only 3D OD + Multiple Camera - Spationtemporal Transformer encorder
 
 https://talktato.tistory.com/28
@@ -214,9 +222,8 @@ https://arxiv.org/pdf/2210.02443.pdf
 
 https://github.com/Divadi/SOLOFusion
 
-MMDetection
-
-https://greeksharifa.github.io/references/2021/09/05/MMDetection02/
+[BEV]
+https://towardsdatascience.com/monocular-bev-perception-with-transformers-in-autonomous-driving-c41e4a893944
 
 Summary Lecture 
 
