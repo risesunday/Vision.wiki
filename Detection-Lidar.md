@@ -16,6 +16,8 @@ Centerpoint++
 
 https://github.com/tianweiy/CenterPoint/
 
+https://kth.diva-portal.org/smash/get/diva2:1704887/FULLTEXT01.pdf
+
 Complex-YOLOv4
 
 https://github.com/AlexeyAB/Complex-YOLOv4-Pytorch
