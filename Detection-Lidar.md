@@ -12,7 +12,6 @@ SWFormer (Waymo)
 
 https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136700422.pdf
 
-
 Centerpoint++
 
 https://github.com/tianweiy/CenterPoint/
