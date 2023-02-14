@@ -143,6 +143,7 @@ https://docs.ultralytics.com/tutorials/train-custom-datasets/
 
 https://ropiens.tistory.com/44
 
+
 [YOLO X] - Anchor free
 
 https://github.com/Megvii-BaseDetection/YOLOX
@@ -200,11 +201,14 @@ https://arxiv.org/pdf/2104.10956.pdf
 
 https://openaccess.thecvf.com/content/ICCV2021W/3DODI/papers/Wang_FCOS3D_Fully_Convolutional_One-Stage_Monocular_3D_Object_Detection_ICCVW_2021_paper.pdf
 
+https://github.com/tianzhi0549/FCOS
+
 https://github.com/open-mmlab/mmdetection3d/blob/master/configs/fcos3d/README.md
 
 https://oceanpang.github.io/pubs/2021.FCOS3D/FCOS3D.pdf
 
-https://github.com/tianzhi0549/FCOS
+https://talktato.tistory.com/27
+
 
 [FCOS3D++]=[PGD]
 
