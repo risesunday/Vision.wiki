@@ -94,6 +94,11 @@ Survey
 
 https://arxiv.org/pdf/2101.01169.pdf
 
+==================================
+
+Local Response Normalization vs Batch Normalization 
+
+https://towardsdatascience.com/difference-between-local-response-normalization-and-batch-normalization-272308c034ac
 
 ==================================
 Precision / Recall
