@@ -52,6 +52,8 @@ https://deeesp.github.io/deep%20learning/DL-Activation-Functions/ (activiation -
 
 [ConvNext v2]
 
+https://arxiv.org/pdf/2301.00808.pdf
+
 https://github.com/facebookresearch/ConvNeXt-V2
 
 [deformable conv v2]
