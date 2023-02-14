@@ -4,19 +4,15 @@ Deep Learning Network
 
 https://github.com/onnx/models/tree/main/vision/classification/resnet/model 
 
-ResNet
+[ResNet]
 
 https://pytorch.org/vision/stable/_modules/torchvision/models/resnet.html
 
-MobileNetv1
+[MobileNetv1/v2/v3]
 
 https://arxiv.org/pdf/1704.04861.pdf
 
-MobileNetv2
-
 https://arxiv.org/pdf/1801.04381.pdf
-
-MobileNetv3
 
 https://arxiv.org/pdf/1905.02244.pdf
 
@@ -30,9 +26,9 @@ Squeeze-and-Excitation Networks
 
 https://arxiv.org/pdf/1709.01507.pdf
 
-EfficientNet
+[EfficientNet]
 
-EfficientNetv2
+[EfficientNetv2]
 
 https://arxiv.org/abs/2104.00298
 
@@ -44,7 +40,25 @@ https://github.com/lukemelas/EfficientNet-PyTorch
 
 https://github.com/hankyul2/EfficientNetV2-pytorch
 
-RegNet
+[RegNet]
+
+[ convnext ] ['22. FAIR ]
+
+https://arxiv.org/pdf/2201.03545.pdf
+
+https://github.com/facebookresearch/ConvNeXt/blob/main/models/convnext.py
+
+https://deeesp.github.io/deep%20learning/DL-Activation-Functions/ (activiation - GELU 포함
+
+[ConvNext v2]
+
+https://github.com/facebookresearch/ConvNeXt-V2
+
+[deformable conv v2]
+
+https://github.com/4uiiurz1/pytorch-deform-conv-v2/blob/master/deform_conv_v2.py
+
+==============================================================
 
 [[Transformer]]
 
@@ -66,13 +80,6 @@ https://github.com/berniwal/swin-transformer-pytorch/blob/master/swin_transforme
 
 https://github.com/microsoft/Swin-Transformer [Pytorch 공식]
 
-[ convnext ] ['22. FAIR ]
-
-https://arxiv.org/pdf/2201.03545.pdf
-
-https://github.com/facebookresearch/ConvNeXt/blob/main/models/convnext.py
-
-https://deeesp.github.io/deep%20learning/DL-Activation-Functions/ (activiation - GELU 포함
 
 [SST] ['22. CVPR] [Waymo Best ? ] [ Lidar ] Embracing Single Stride 3D Object Detector with Sparse Transformer
 
@@ -80,9 +87,6 @@ https://arxiv.org/pdf/2112.06375v1.pdf
 
 https://github.com/tusimple/sst
 
-[deformable conv v2]
-
-https://github.com/4uiiurz1/pytorch-deform-conv-v2/blob/master/deform_conv_v2.py
 
 Survey
 
