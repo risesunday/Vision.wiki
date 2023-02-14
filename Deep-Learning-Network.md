@@ -8,6 +8,8 @@ https://github.com/onnx/models/tree/main/vision/classification/resnet/model
 
 https://pytorch.org/vision/stable/_modules/torchvision/models/resnet.html
 
+[ResNext]
+
 [MobileNetv1/v2/v3]
 
 https://arxiv.org/pdf/1704.04861.pdf
@@ -22,7 +24,13 @@ https://housekdk.gitbook.io/ml/ml/deployment/mobilenet
 
 https://github.com/leaderj1001/MobileNetV3-Pytorch/
 
-Squeeze-and-Excitation Networks
+[DCNv1/v2 - Deformable Convolutional Networks ]
+
+https://towardsdatascience.com/review-dcn-deformable-convolutional-networks-2nd-runner-up-in-2017-coco-detection-object-14e488efce44
+
+https://github.com/jinfagang/DCNv2_latest
+
+[Squeeze-and-Excitation Networks]
 
 https://arxiv.org/pdf/1709.01507.pdf
 
