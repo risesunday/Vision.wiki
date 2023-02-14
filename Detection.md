@@ -199,6 +199,12 @@ https://talktato.tistory.com/28
 
 https://github.com/fundamentalvision/BEVFormer
 
+[Solo Fusion]
+
+https://arxiv.org/pdf/2210.02443.pdf
+
+https://github.com/Divadi/SOLOFusion
+
 MMDetection
 
 https://greeksharifa.github.io/references/2021/09/05/MMDetection02/
