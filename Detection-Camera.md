@@ -1,4 +1,4 @@
-Detection
+[[ Mono Camera 2D Detection]] 
 
 RealTime DT (coco) https://paperswithcode.com/sota/real-time-object-detection-on-coco
 
@@ -179,7 +179,11 @@ https://arxiv.org/abs/1904.01355
 
 FAD https://arxiv.org/pdf/2007.12075.pdf
 
-MMDetection
+https://github.com/tianzhi0549/FCOS
+
+https://gaussian37.github.io/vision-detection-fcos/
+
+[MMDetection]
 
 https://greeksharifa.github.io/references/2021/09/05/MMDetection02/
 
@@ -197,6 +201,7 @@ https://oceanpang.github.io/pubs/2021.FCOS3D/FCOS3D.pdf
 
 [FCOS3D++]=[PGD]
 
+https://arxiv.org/abs/2107.14160
 
 [MV-FOS3D++]
 
