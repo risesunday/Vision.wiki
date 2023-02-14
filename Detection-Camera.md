@@ -71,6 +71,7 @@ Object Detection fine tuing 튜토리얼
 https://wordbe.tistory.com/entry/Object-Detection-%EC%98%88%EC%A0%9C-%EC%84%A4%EB%AA%85-%EC%BD%94%EB%93%9C%ED%8F%AC%ED%95%A8-Pytorch
 
 TF
+
 https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/tf2_detection_zoo.m
 
 https://github.com/AlexeyAB/darknet
@@ -187,6 +188,8 @@ FAD https://arxiv.org/pdf/2007.12075.pdf
 
 https://greeksharifa.github.io/references/2021/09/05/MMDetection02/
 
+https://github.com/open-mmlab/mmdeploy/blob/master/docs/en/07-developer-guide/architecture.md
+
 ==========================================================
 
 [[ 3D Detection ]]
@@ -234,7 +237,6 @@ https://proceedings.mlr.press/v164/wang22b.html
 https://talktato.tistory.com/28
 
 https://github.com/fundamentalvision/BEVFormer
-
 
 [BEV]
 
