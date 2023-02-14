@@ -193,6 +193,8 @@ https://greeksharifa.github.io/references/2021/09/05/MMDetection02/
 
 [FCOS3D]
 
+https://arxiv.org/pdf/2104.10956.pdf
+
 https://openaccess.thecvf.com/content/ICCV2021W/3DODI/papers/Wang_FCOS3D_Fully_Convolutional_One-Stage_Monocular_3D_Object_Detection_ICCVW_2021_paper.pdf
 
 https://github.com/open-mmlab/mmdetection3d/blob/master/configs/fcos3d/README.md
