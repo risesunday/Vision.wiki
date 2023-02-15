@@ -80,6 +80,8 @@ PointPillar
 
 https://talktato.tistory.com/15?category=1069578
 
+https://dreambreaker-ds.tistory.com/entry/PointPillars-Fast-Encoders-for-Object-Detection-from-Point-Clouds
+
 SECOND
 
 https://github.com/nutonomy/second.pytorch/blob/master/second/pytorch/models/voxelnet.py
