@@ -2,6 +2,8 @@
 
 https://github.com/open-mmlab/mmdetection/
 
+https://mmdetection.readthedocs.io/en/latest/
+
 https://cake.tistory.com/40
 
 https://comlini8-8.tistory.com/85
@@ -16,13 +18,17 @@ https://medium.com/axinc-ai/exporting-mmdetection-models-to-onnx-format-3ec839c3
 
 https://github.com/open-mmlab/mmdetection3d
 
+https://mmdetection3d.readthedocs.io/en/latest/
+
 https://mmdetection.readthedocs.io/en/v2.11.0/get_started.html
 
 [ mmcv ] 
 
-https://mmcv.readthedocs.io/en/latest/get_started/installation.html
-
 https://github.com/open-mmlab/mmcv
+
+https://mmcv.readthedocs.io/en/latest/
+
+https://mmcv.readthedocs.io/en/latest/get_started/installation.html
 
 MMCV is a foundational library for computer vision research and it provides the following functionalities:
 
