@@ -16,6 +16,8 @@ https://wikidocs.net/28
 
 https://wikidocs.net/73785
 
+https://wikidocs.net/book/4170
+
 파이썬 블로그 
 
 https://nadocoding.tistory.com/?page=2
