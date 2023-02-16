@@ -146,6 +146,16 @@ https://jjuke-brain.tistory.com/45?category=956168
 
 Exploring Point-BEV Fusion for 3D Point Cloud Object Tracking with Transformer https://arxiv.org/pdf/2208.05216.pdf
 
+
+===================================
+
+Sparse Conv
+
+
+https://rancheng.github.io/Sparse-Convolution-Explained/
+
+===================================
+
 [라이다] 
 
 PCL
