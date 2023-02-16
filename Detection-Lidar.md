@@ -151,6 +151,7 @@ Exploring Point-BEV Fusion for 3D Point Cloud Object Tracking with Transformer h
 
 Sparse Conv
 
+https://towardsdatascience.com/how-does-sparse-convolution-work-3257a0a8fd1
 
 https://rancheng.github.io/Sparse-Convolution-Explained/
 
