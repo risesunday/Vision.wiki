@@ -1,6 +1,6 @@
 Pytorch (inc. CUDA)
 
-https://runebook.dev/ko/docs/pytorch/
+https://runebook.dev/ko/docs/pytorch/ (good)
 
 https://greeksharifa.github.io/pytorch/2018/11/10/pytorch-usage-03-How-to-Use-PyTorch/ [간단 설명]
 
@@ -35,6 +35,10 @@ https://justkode.kr/deep-learning/pytorch-save (저장/불러오기)
 BatchNorm https://wegonnamakeit.tistory.com/47
 
 Torchscript Jit https://happy-jihye.github.io/dl/torch-2/
+
+Module
+
+https://velog.io/@leaps/Pytorch-1.-Config-module-%EB%A7%8C%EB%93%A4%EA%B8%B0
 
 [TorchVision]
 
