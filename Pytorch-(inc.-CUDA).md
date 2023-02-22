@@ -90,6 +90,8 @@ Onnx2pytorch https://velog.io/@eric9687/onnx2torch%EC%99%80-onnx-modifier
 
 Onnx2pytorch https://github.com/ENOT-AutoDL/onnx2torch
 
+onnxmodifier https://github.com/ZhangGe6/onnx-modifier
+
 [Training] 
 
 Practical Quantization in PyTorch https://pytorch.org/blog/quantization-in-practice/
