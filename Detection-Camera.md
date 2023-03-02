@@ -185,6 +185,10 @@ https://gaussian37.github.io/vision-detection-fcos/
 
 FAD https://arxiv.org/pdf/2007.12075.pdf
 
+[DETR] 
+
+https://wikidocs.net/145910
+
 [MMDetection]
 
 https://greeksharifa.github.io/references/2021/09/05/MMDetection02/
