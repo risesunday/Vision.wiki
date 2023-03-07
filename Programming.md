@@ -12,6 +12,8 @@ https://www.lainyzine.com/ko/article/git-clone-command/
 
 C++
 
+http://www.tcpschool.com/cpp/cpp_polymorphism_virtual
+
 https://modoocode.com/135
 
 VSCode Extension
