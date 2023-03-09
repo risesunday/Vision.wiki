@@ -134,10 +134,15 @@ partial https://tempdev.tistory.com/36
 
 이미지 처리 비교 cv https://csm-kr.tistory.com/m/36
 
+[Misc.]
+
+
+
 [Training]
 
 https://losskatsu.github.io/machine-learning/epoch-batch/#
 
+IOU, GIOU LOSS https://silhyeonha-git.tistory.com/3
 ================================================
 
 NVIDIA
