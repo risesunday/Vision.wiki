@@ -50,6 +50,10 @@ https://deep-learning-study.tistory.com/647
 
 https://arxiv.org/pdf/2105.07576.pdf
 
+CBN (GN, BN 비교) https://deep-learning-study.tistory.com/635
+
+https://arxiv.org/pdf/2002.05712.pdf
+
 [TorchVision]
 
 https://github.com/pytorch/vision
