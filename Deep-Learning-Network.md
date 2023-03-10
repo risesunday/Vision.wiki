@@ -97,6 +97,9 @@ https://arxiv.org/pdf/2112.06375v1.pdf
 
 https://github.com/tusimple/sst
 
+[Graph Neural Network]
+
+https://hip-studyrecord.tistory.com/35
 
 Survey
 
