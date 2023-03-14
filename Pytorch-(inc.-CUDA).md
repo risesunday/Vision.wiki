@@ -42,7 +42,7 @@ https://velog.io/@leaps/Pytorch-1.-Config-module-%EB%A7%8C%EB%93%A4%EA%B8%B0
 
 [Training]
 
-BatchNorm
+[Normalization] BatchNorm
 
 https://wegonnamakeit.tistory.com/47
 
@@ -53,6 +53,8 @@ https://arxiv.org/pdf/2105.07576.pdf
 CBN (GN, BN 비교) https://deep-learning-study.tistory.com/635
 
 https://arxiv.org/pdf/2002.05712.pdf
+
+BN은 ICS 문제를 해결한 것이 아니고 Optimization Landscape를 smooth 하게 만들기 때문에 좋은 성능을 냄 https://arxiv.org/abs/1805.11604
 
 [TorchVision]
 
