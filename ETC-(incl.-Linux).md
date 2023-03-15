@@ -86,6 +86,10 @@ PCI https://wiki.kldp.org/Translations/html/The_Linux_Kernel-KLDP/tlk6.html
 
 https://jayleekr.github.io/posts/YoctoBasics-1/
 
+[Opencv]
+
+ARM 설치 https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842363/OpenCV+Installation
+
 [GIT]
 
 https://backlog.com/git-tutorial/kr/stepup/stepup1_1.html
