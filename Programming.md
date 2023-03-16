@@ -24,6 +24,8 @@ CMake
 
 https://modoocode.com/332
 
+https://gist.github.com/luncliff/6e2d4eb7ca29a0afd5b592f72b80cb5c
+
 https://cmake.org/cmake/help/v2.8.12/cmake.html
 
 https://cgold.readthedocs.io/en/latest/
@@ -31,6 +33,8 @@ https://cgold.readthedocs.io/en/latest/
 https://gist.github.com/dongbum/d1d49e38a20f9cf52ea39f9ce2702160
 
 https://www.tuwlab.com/27260
+
+https://coding-robot.tistory.com/8
 
 [ 리눅스-Kernel ]
 
@@ -58,6 +62,15 @@ QNX - Microkernel in Operating Systems
 
 https://github.com/kkhoot/PAA
 
+[ Opencv 설치 ]
+
+https://gist.github.com/nathzi1505/858a140b4ab621209b0e71c8a55df221
+
+https://darkpgmr.tistory.com/184
+
+https://velog.io/@bbirong/Ubuntu-18.04%EC%97%90-OpenCV-4.2-%EC%84%A4%EC%B9%98
+
+https://jainn.tistory.com/12
 
 
 
