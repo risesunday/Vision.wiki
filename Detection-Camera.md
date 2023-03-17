@@ -80,28 +80,6 @@ https://debuggercafe.com/semantic-segmentation-using-pytorch-deeplabv3-resnet50/
 
 https://github.com/uvipen/SSD-pytorch/
 
-Yolov3-Yolov4-image
-
-https://wikidocs.net/163607 [Good]
-
-https://github.com/Seonghoon-Yu/AI_Paper_Review/blob/master/Object_Detection/YOLOv3(2018).ipynb [ pytorch ] 
-
-https://github.com/eriklindernoren/PyTorch-YOLOv3 [ Pytorch ]
-
-https://deep-learning-study.tistory.com/568 [ YoloV3 설명 + pytorch 코드]
-
-https://github.com/WongKinYiu/ScaledYOLOv4 [ Pytorch ]
-
-https://github.com/RichardMinsooGo-ML/TF2.0-Yolov3-Yolov4-image [TF]
-
-https://github.com/AlexeyAB/darknet [c, python]
-
-https://github.com/pjreddie/darknet [c, python]
-
-https://jjeamin.github.io/darknet_book/part1_paper/yolov4.html [c, python]
-
-https://pyimagesearch.com/2022/04/04/introduction-to-the-yolo-family/
-
 mobilenetv2
 
 TF  https://www.tensorflow.org/api_docs/python/tf/keras/applications/mobilenet_v2/MobileNetV2?hl=ko
@@ -124,6 +102,40 @@ https://jisuhan.tistory.com/entry/CNN-ResNet50-%ED%86%BA%EC%95%84%EB%B3%B4%EA%B8
 [Mobilenetv2]
 
 https://gaussian37.github.io/dl-concept-mobilenet_v2/
+
+[ Yolov3-Yolov4-image ]
+
+https://wikidocs.net/163607 [Good]
+
+https://github.com/Seonghoon-Yu/AI_Paper_Review/blob/master/Object_Detection/YOLOv3(2018).ipynb [ pytorch ] 
+
+https://github.com/eriklindernoren/PyTorch-YOLOv3 [ Pytorch ]
+
+https://deep-learning-study.tistory.com/568 [ YoloV3 설명 + pytorch 코드]
+
+https://github.com/WongKinYiu/ScaledYOLOv4 [ Pytorch ]
+
+https://github.com/RichardMinsooGo-ML/TF2.0-Yolov3-Yolov4-image [TF]
+
+https://github.com/AlexeyAB/darknet [c, python]
+
+https://github.com/pjreddie/darknet [c, python]
+
+https://jjeamin.github.io/darknet_book/part1_paper/yolov4.html [c, python]
+
+https://pyimagesearch.com/2022/04/04/introduction-to-the-yolo-family/
+
+[YOLO V3 - 후처리] 
+
+https://daewonyoon.tistory.com/299
+
+https://csm-kr.tistory.com/11
+
+https://wikidocs.net/176409
+
+https://wikidocs.net/163012
+
+
 
 [YOLO V4]
 
@@ -239,6 +251,8 @@ https://arxiv.org/pdf/2110.06922.pdf
 https://github.com/WangYueFt/detr3d
 
 https://proceedings.mlr.press/v164/wang22b.html
+
+https://talktato.tistory.com/41
 
 [BEVFormer] - Camera Only 3D OD + Multiple Camera - Spationtemporal Transformer encorder
 
