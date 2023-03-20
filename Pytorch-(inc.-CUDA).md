@@ -108,11 +108,21 @@ Onnx2pytorch https://github.com/ENOT-AutoDL/onnx2torch
 
 onnxmodifier https://github.com/ZhangGe6/onnx-modifier
 
-[Training] 
+[ONNX] - Quantization
+
+https://velog.io/@jooh95/%EB%94%A5%EB%9F%AC%EB%8B%9D-Quantization%EC%96%91%EC%9E%90%ED%99%94-%EC%A0%95%EB%A6%AC
 
 Practical Quantization in PyTorch https://pytorch.org/blog/quantization-in-practice/
 
 https://velog.io/@woojinn8/LightWeight-Deep-Learning-2.-Quantization
+
+https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html#quantization-overview
+
+https://github.com/microsoft/onnxruntime-inference-examples/tree/main/quantization
+
+https://medium.com/@sanjanasrinivas73/post-training-static-quantization-pytorch-37dd187ba105
+
+[Training] 
 
 [Tips] 
 
