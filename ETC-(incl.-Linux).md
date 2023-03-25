@@ -68,6 +68,8 @@ https://blog.leocat.kr/notes/2018/04/23/sshfs-mount-remote-server-using-ssh
 
 [Linux 커널]
 
+https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/
+
 https://karatus.tistory.com/170
 
 http://www.iamroot.org/xe/index.php?mid=HOME
