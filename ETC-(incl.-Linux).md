@@ -84,6 +84,10 @@ file:///home/sapeon/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C/3%EA%B8%B0_%EB%B0%95%EC
 
 PCI https://wiki.kldp.org/Translations/html/The_Linux_Kernel-KLDP/tlk6.html
 
+[Window-Linux 설치]
+
+https://ingu627.github.io/tips/install_ubuntu/
+
 [Yocto]
 
 https://jayleekr.github.io/posts/YoctoBasics-1/
