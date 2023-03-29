@@ -92,8 +92,6 @@ https://tutorials.pytorch.kr/advanced/super_resolution_with_onnxruntime.html
 
 https://pytorch.org/docs/stable/onnx.html#avoiding-pitfalls
 
-onnx quantization https://fs-eire.github.io/onnxruntime/docs/performance/quantization.html
-
 onnx-simplifier ONNX simplifier https://github.com/daquexian/onnx-simplifier
 
 onnx-simplifier https://velog.io/@eric9687/Onnx-simplifier-feat.-Netron
@@ -110,7 +108,9 @@ onnxmodifier https://github.com/ZhangGe6/onnx-modifier
 
 [ONNX] - Quantization
 
-https://velog.io/@jooh95/%EB%94%A5%EB%9F%AC%EB%8B%9D-Quantization%EC%96%91%EC%9E%90%ED%99%94-%EC%A0%95%EB%A6%AC
+https://velog.io/@jooh95/%EB%94%A5%EB%9F%AC%EB%8B%9D-Quantization%EC%96%91%EC%9E%90%ED%99%94-%EC%A0%95%EB%A6%AC (good)
+
+https://fs-eire.github.io/onnxruntime/docs/performance/quantization.html
 
 Practical Quantization in PyTorch https://pytorch.org/blog/quantization-in-practice/
 
@@ -121,6 +121,8 @@ https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html#qu
 https://github.com/microsoft/onnxruntime-inference-examples/tree/main/quantization
 
 https://medium.com/@sanjanasrinivas73/post-training-static-quantization-pytorch-37dd187ba105
+
+Quantization Algorithms https://intellabs.github.io/distiller/algo_quantization.html
 
 [Training] 
 
