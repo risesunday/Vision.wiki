@@ -1,5 +1,9 @@
 Deep Learning Network
 
+[e-Book]
+
+Dive into Deep Learning https://d2l.ai/d2l-en.pdf
+
 [onnx]
 
 https://github.com/onnx/models/tree/main/vision/classification/resnet/model 
