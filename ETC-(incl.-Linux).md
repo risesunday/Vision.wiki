@@ -68,6 +68,10 @@ https://blog.leocat.kr/notes/2018/04/23/sshfs-mount-remote-server-using-ssh
 
 [Linux 커널]
 
+http://hallosophie23.tistory.com/51 (good)
+
+https://wogh8732.tistory.com/280?category=807175 (good)
+
 https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/
 
 https://karatus.tistory.com/170
