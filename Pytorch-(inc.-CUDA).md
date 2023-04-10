@@ -150,6 +150,10 @@ partial https://tempdev.tistory.com/36
 
 이미지 처리 비교 cv https://csm-kr.tistory.com/m/36
 
+[모델 수정] 
+
+model 에 접근하기, 특정 layer 변경 (namedchildren) https://mvje.tistory.com/41
+
 [Misc.]
 
 
