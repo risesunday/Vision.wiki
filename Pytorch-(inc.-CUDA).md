@@ -2,6 +2,8 @@ Pytorch (inc. CUDA)
 
 https://runebook.dev/ko/docs/pytorch/ (good)
 
+https://lightning.ai/docs/pytorch/stable/notebooks/course_UvA-DL/01-introduction-to-pytorch.html (good)
+
 https://greeksharifa.github.io/pytorch/2018/11/10/pytorch-usage-03-How-to-Use-PyTorch/ [간단 설명]
 
 https://pytorch.org/tutorials/
