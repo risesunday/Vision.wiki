@@ -23,6 +23,9 @@ https://velog.io/@minkyu4506/NeRF-Representing-Scenes-asNeural-Radiance-Fields-f
 https://velog.io/@yoorachoi/FlowNet2-%EB%85%BC%EB%AC%B8-%EC%9A%94%EC%95%BD-%EB%B0%8F-%EA%B0%9C%EB%85%90-%EC%A0%95%EB%A6%AC
 
 [Docker]
+
+https://keyog.tistory.com/43 (설치)
+
 https://gzupark.dev/blog/A-guide-to-make-the-reproducible-environment-using-the-Docker-for-deep-learning-researcher/#%EA%B7%B8%EB%9E%98%ED%94%BD%EC%B9%B4%EB%93%9C-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84-%EC%84%A4%EC%B9%98
 
 https://losskatsu.github.io/it-infra/docker03/#
