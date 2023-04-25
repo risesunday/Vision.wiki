@@ -104,6 +104,8 @@ NPU Accelerating DNN on Mobile Multicore NPUs
 
 https://dl.acm.org/doi/pdf/10.1145/3579990.3580015
 
+How Systolic Array Works https://autosa.readthedocs.io/en/latest/tutorials/matrix_multiplication.html
+
 [HW - Dev kit]
 
 NXP i.MX8
